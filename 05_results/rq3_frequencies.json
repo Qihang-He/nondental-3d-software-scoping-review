@@ -1,44 +1,44 @@
 {
-  "N_analysed": 853,
-  "N_included": 853,
-  "n_studies": 853,
-  "n_included_total": 853,
+  "N_analysed": 834,
+  "N_included": 834,
+  "n_studies": 834,
+  "n_included_total": 834,
   "advantages": [
     {
       "code": "A6",
       "label": "Improved accuracy or measurement precision",
-      "n": 404,
-      "pct": 47.4
+      "n": 393,
+      "pct": 47.1
     },
     {
       "code": "A9",
       "label": "No advantage explicitly reported",
-      "n": 345,
-      "pct": 40.4
+      "n": 341,
+      "pct": 40.9
     },
     {
       "code": "A5",
       "label": "Automation and time efficiency",
-      "n": 294,
-      "pct": 34.5
+      "n": 284,
+      "pct": 34.1
     },
     {
       "code": "A3",
       "label": "Cost savings / free or open-source access",
-      "n": 113,
-      "pct": 13.2
+      "n": 111,
+      "pct": 13.3
     },
     {
       "code": "A1",
       "label": "Greater geometric freedom / customisation",
-      "n": 107,
-      "pct": 12.5
+      "n": 105,
+      "pct": 12.6
     },
     {
       "code": "A2",
       "label": "Analysis functions unavailable in dental platforms",
-      "n": 84,
-      "pct": 9.8
+      "n": 80,
+      "pct": 9.6
     },
     {
       "code": "A4",
@@ -51,20 +51,20 @@
     {
       "code": "C9",
       "label": "No challenge explicitly reported",
-      "n": 561,
-      "pct": 65.8
+      "n": 548,
+      "pct": 65.7
     },
     {
       "code": "C4",
       "label": "Limited validation evidence",
-      "n": 269,
+      "n": 263,
       "pct": 31.5
     },
     {
       "code": "C5",
       "label": "Time-consuming workflow",
       "n": 26,
-      "pct": 3.0
+      "pct": 3.1
     },
     {
       "code": "C1",
@@ -107,20 +107,20 @@
     {
       "code": "G1",
       "label": "Need for clinical validation",
-      "n": 550,
+      "n": 538,
       "pct": 64.5
     },
     {
       "code": "G4",
       "label": "Need for larger or multi-centre samples",
-      "n": 301,
-      "pct": 35.3
+      "n": 296,
+      "pct": 35.5
     },
     {
       "code": "G9",
       "label": "No gap explicitly reported",
-      "n": 259,
-      "pct": 30.4
+      "n": 253,
+      "pct": 30.3
     },
     {
       "code": "G3",
@@ -131,7 +131,7 @@
     {
       "code": "G2",
       "label": "Need for automation or AI integration",
-      "n": 20,
+      "n": 19,
       "pct": 2.3
     }
   ]

@@ -12,10 +12,10 @@ script with a one-line purpose, line count and checksum.
 02_scripts/03_selection/                building the locked included set and the PRISMA chain
 02_scripts/04_charting/                 software canonicalisation, dates, journals, country, design
 02_scripts/05_analysis/                 statistics, contingency analysis, clustering, RQ3
-02_scripts/06_figures/                  Figures 1-6 and Supplementary Figure S1
+02_scripts/06_figures/                  Figures 1-5 and the assembled preview
 02_scripts/07_documents/                supplementary files, provenance table, manuscript checks
 02_scripts/08_verification/             sample re-examination: evidence pack and per-record verdicts
-02_scripts/99_exploratory/              superseded one-off QC scripts (kept for the audit trail)
+02_scripts/              superseded one-off QC scripts (kept for the audit trail)
 ```
 
 ## Execution order
@@ -28,14 +28,14 @@ every statistic, table and figure, because the model logs are already deposited.
 
 | # | Script | Produces |
 |---|---|---|
-| 1 | `04_charting/_tools_fix_dates_journals.py` | half-year periods, normalised journal names |
-| 2 | `05_analysis/_tools_archetype.py` | workflow archetypes |
-| 3 | `05_analysis/_tools_stats_core.py` | **`05_results/statistics_core.json` — the single source of truth** |
-| 4 | `05_analysis/_tools_extra_stats.py` | trend regression, contingency analysis, co-occurrence |
-| 5 | `03_selection/_update_prisma.py` | two-stage PRISMA chain |
-| 6 | `05_analysis/_rq3_summarize.py` | RQ3 frequencies |
-| 7 | `06_figures/_run_figs.py`, `make_supp_fig.py` | Figures 1-5, Supplementary Figure S1 |
-| 8 | `07_documents/_tools_supp2.py`, `_tools_supp3.py` | Supplementary Files 2 and 3, provenance table |
+| 1 | `02_scripts/04_charting/fix_dates_journals.py` | half-year periods, normalised journal names |
+| 2 | `02_scripts/05_analysis/archetype.py` | workflow archetypes |
+| 3 | `02_scripts/05_analysis/stats_core.py` | **`05_results/statistics_core.json` — the single source of truth** |
+| 4 | `02_scripts/05_analysis/extra_stats.py` | trend regression, contingency analysis, co-occurrence |
+| 5 | `02_scripts/03_selection/update_prisma.py` | two-stage PRISMA chain |
+| 6 | `02_scripts/05_analysis/rq3_summarize.py` | RQ3 frequencies |
+| 7 | `06_figures/make_*.py` | Figures 1-5 (190 mm wide, 600 dpi, fonts embedded) |
+| 8 | `02_scripts/07_documents/supp2.py`, `02_scripts/07_documents/supp3.py` | Supplementary Files 3 and 5, provenance table |
 
 `python run_pipeline.py` runs this list; `--with-model` additionally re-runs the
 model-assisted steps (requires an API key).
@@ -50,5 +50,5 @@ ROOT = os.environ.get('SCOPING_ROOT') or <derived from the file location>
 
 so they run unchanged from either the original project layout or a clone of this
 repository once `SCOPING_ROOT` points at the working copy that contains the data
-folders. Scripts in `99_exploratory/` were **not** normalised and keep the original
+folders. Scripts in `` were **not** normalised and keep the original
 absolute paths.

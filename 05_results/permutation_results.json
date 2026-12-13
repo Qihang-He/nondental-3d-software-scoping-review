@@ -1,0 +1,26 @@
+{
+  "discipline_family": {
+    "table": "12 x 7",
+    "n_assignments": 1494,
+    "chi2": 376.0,
+    "df": 66,
+    "V": 0.205,
+    "cohen_w": 0.5,
+    "p_empirical": "< 0.0001",
+    "null_mean": 54.5,
+    "null_q95": 73.6,
+    "method": "study-level permutation, 10,000 permutations; whole software-family profiles are reassigned across studies with the discipline profiles held fixed"
+  },
+  "scenario_family": {
+    "table": "6 x 7",
+    "n_assignments": 1446,
+    "chi2": 802.9,
+    "df": 30,
+    "V": 0.333,
+    "cohen_w": 0.75,
+    "p_empirical": "< 0.0001",
+    "null_mean": null,
+    "null_q95": null,
+    "method": "study-level permutation, 10,000 permutations; whole software-family profiles are reassigned across studies with the discipline profiles held fixed"
+  }
+}

@@ -1,4 +1,4 @@
-﻿record_id,Key,Title,Archetype
+﻿序号,Key,Title,Archetype
 1,49BSQFC2,"Tooth shape and sex estimation: a 3D geometric morphometric landmark-based comparative analysis of artificial neural networks, support vector machines, and Random Forest models",1
 2,88HUKGCR,Evaluation of the use of PEEK material in post-core and crown restorations using finite element analysis,3
 3,AES2CIZM,Automated assessment of mandibular shape asymmetry in 3-dimensions.,1
@@ -6,7 +6,7 @@
 5,HIB4B72X,Comparison of digital study model superimposition methods using implant-supported crowns and best-fit algorithms,2
 6,4ZGWKF9Y,Estimation of centers of rotation of the maxillary incisors during nonextraction space closure using the Invisalign appliance,1
 7,P23TVHFB,Effect of build angle and layer height on the accuracy of 3-dimensional printed dental models,2
-8,I7KVKAFC,Effect of print orientation and duration of ultraviolet curing on the dimensional accuracy of a 3-dimensionally printed orthodontic clear aligner design,4
+8,I7KVKAFC,Effect of print orientation and duration of ultraviolet curing on the dimensional accuracy of a 3-dimensionally printed orthodontic clear aligner design,2
 9,378PQPRK,Three-dimensional zone of centers of resistance in maxillary central incisors and first molars: Couple-based finite element determination,3
 10,SE6G5JDN,Comparison of 1-and 3-piece directly 3-dimensional printed indirect bonding trays: An in vitro study,2
 11,PDF7C9KQ,Evaluation of planned and achieved root angulation changes in teeth adjacent to mandibular premolar extraction sites in patients treated with Invisalign: A retrospective study,1
@@ -16,7 +16,7 @@
 15,HIY5AECS,Biomechanical analysis of subcondylar fracture fixation using miniplates at different positions and of different lengths,3
 16,GHP84UX8,Where is the center of resistance of a maxillary first molar? A 3-dimensional finite element analysis,1
 17,U5GXFII9,Cross-modality imaging of bisphosphonate-treated murine jawbones,1
-18,9LU3ERIG,Three-Dimensional Tooth Models with Pulp Cavity Enhance Dental Anatomy Education,4
+18,9LU3ERIG,Three-Dimensional Tooth Models with Pulp Cavity Enhance Dental Anatomy Education,1
 19,T8Q2R8EA,Effect of the presence of orthodontic brackets on intraoral scans.,2
 20,3NRBHY63,Application of a virtual and mixed reality-navigation system using commercially available devices to the lateral temporal bone resection.,1
 21,6SIK9KIX,A Feasibility Study of HoloLens Ear Image Guidance for Ear Reconstruction,1
@@ -37,7 +37,7 @@
 36,IHRNZSRA,Optimum design of reference points distribution in three-dimensional reconstruction of dental model in intercuspal position,4
 37,FIBFTP9V,Use of open-source software and photogrammetry in the fabrication of 3D-printed custom trays for edentulous patients: A technical guide,4
 38,HIZDAWBD,Convolutional neural network for automated tooth segmentation on intraoral scans,1
-39,CXWGAQ8R,Comparison the accuracy of a novel implant robot surgery and dynamic navigation system in dental implant surgery: an in vitro pilot study,2
+39,CXWGAQ8R,Comparison the accuracy of a novel implant robot surgery and dynamic navigation system in dental implant surgery: an in vitro pilot study,1
 40,HVIZBRYA,Morphological changes of the root apex in anterior teeth with periapical periodontitis: an in-vivo study,1
 41,8N2YELVJ,Digital measurement method for comparing the absolute marginal discrepancy of three-unit ceramic fixed dental prostheses fabricated using conventional and digital technologies,2
 42,586DI265,Two step approach for detecting and segmenting the second mesiobuccal canal of maxillary first molars on cone beam computed tomography (CBCT) images via artificial intelligence,1
@@ -59,10 +59,10 @@
 58,RI7R6Y8M,Stress distribution in zirconia-reinforced glass ionomer restorations in molar incisor hypomineralization: A finite element analysis,3
 59,37PRIYQ7,Intra-oral scan segmentation using deep learning,1
 60,FS7LLKDV,Strain gauge analysis and deformation detection of maxillary denture bases reinforced by CAD/CAM milled zirconia and cobalt chromium (Co-Cr) frameworks: An in-vitro study,2
-61,SDN96I58,Biomechanical analysis of stress around the tilted implants with different cantilever lengths in all-on-4 concept,4
+61,SDN96I58,Biomechanical analysis of stress around the tilted implants with different cantilever lengths in all-on-4 concept,1
 62,YUI4LKWS,Biomechanical comparison of different framework materials in mandibular overdenture prosthesis supported with implants of different sizes: a finite element analysis,3
 63,IG7LMPC6,"Biomechanical behavior of titanium, cobalt-chromium, zirconia, and PEEK frameworks in implant-supported prostheses: a dynamic finite element analysis",3
-64,WANWYQUE,Case report: Fabrication of a dental implant guide based on tetrahedron positioning technology,2
+64,WANWYQUE,Case report: Fabrication of a dental implant guide based on tetrahedron positioning technology,1
 65,4RZD5BRS,Deep learning-based automatic segmentation of MRONJ lesions on CBCT images,1
 66,AGL676NH,Effect of the prosthetic index on stress distribution in Morse taper connection implant system and peri-implant bone: a 3D finite element analysis,3
 67,2QFH389T,Investigating the impact of diameters and thread designs on the Biomechanics of short implants placed in D4 bone: a 3D finite element analysis,3
@@ -84,9 +84,8 @@
 83,TQG3WKJX,Three-Dimensional FEA Analysis of the Stress Distribution on Titanium and Graphene Frameworks Supported by 3 or 6-Implant Models,3
 84,3IEUJSUM,A reliable micro-CT-based method reveals dynamic changes to alveolar bone and tooth root following ligature-induced periodontal injury in the mouse,1
 85,UMFZ4A7L,"The 3D skull 0-4?years: A validated, generative, statistical shape model.",1
-86,UQR3H5EW,Different Treatment Modalities Using Dental Implants in the Posterior Maxilla: A Finite Element Analysis.,3
 87,NMYGPRBY,Carbon fiber-reinforced PEEK as a framework material for single implant-retained mandibular overdentures,3
-88,U4EFVD3N,Bioprinting on 3D Printed Titanium Scaffolds for Periodontal Ligament Regeneration,4
+88,U4EFVD3N,Bioprinting on 3D Printed Titanium Scaffolds for Periodontal Ligament Regeneration,1
 89,GBU6N5KA,Three-Dimensional Finite Element Analysis of Different Connector Designs for All-Ceramic Implant-Supported Fixed Dental Prostheses.,3
 90,SCPVCH8P,Scanning Accuracy of 10 Intraoral Scanners for Single-crown and Three-unit Fixed Denture Preparations: An In Vitro Study.,2
 91,GCV6RFJL,Cadaveric Study and Micro-Computed Tomography of the Anatomy of Palatine Aponeurosis and its Link to the Soft Palate Muscles and Pharyngeal Muscles.,1
@@ -97,7 +96,7 @@
 96,WUGG7RGX,Accuracy of digital and conventional implant-level impression techniques for maxillary full-arch screw-retained prosthesis: A crossover randomized trial.,2
 97,6BY72ZIY,Assessment of the application of a novel three-dimension printing individualized titanium mesh in alveolar bone augmentation: A retrospective study,1
 98,HECHH8ZW,Comparison of Different Frameworks and Implant Angulations in All-On-Four and Six Concepts: A Finite Element Analysis,3
-99,PLCSV5QB,Intra Oral Photogrammetry: Trueness Evaluation of Novel Technology for Implant Complete-Arch Digital Impression In Vitro,2
+99,PLCSV5QB,Intra Oral Photogrammetry: Trueness Evaluation of Novel Technology for Implant Complete-Arch Digital Impression In Vitro,4
 100,4H956ZKF,“Three-in-one” patient-specific surgical guides for simultaneous dental implants in fibula flap jaw reconstruction: A prospective case series,1
 101,CWYF2FX9,Comparison of the accuracy of implant placement using different drilling systems for static computer-assisted implant surgery: A simulation-based experimental study,4
 102,AY74A6GH,Artificial intelligence and mixed reality for dental implant planning: A technical note,1
@@ -105,9 +104,8 @@
 104,MXRP67U6,Accuracy and safety of a haptic operated and machine vision controlled collaborative robot for dental implant placement: A?translational study.,1
 105,ECIFX957,Clinical evaluation of autonomous robotic-assisted full-arch implant surgery: A 1-year prospective clinical study.,2
 106,XFVSNR6Q,"Computer-assisted bone augmentation, implant planning and placement: An in vitro investigation",2
-107,53KUMU6R,Validation of a novel AI-based automated multimodal image registration of CBCT and intraoral scan aiding presurgical implant planning,2
+107,53KUMU6R,Validation of a novel AI-based automated multimodal image registration of CBCT and intraoral scan aiding presurgical implant planning,1
 108,GAYWQD7W,/Does the geometry of scan bodies affect the alignment accuracy of computer-aided design in implant digital workflow: An in vitro study?,2
-109,YCHGF3KN,Developing a three-dimensional statistical shape model of normal dentition using an automated algorithm and normal samples,1
 110,F6T9LBCV,Automatic virtual reconstruction of maxillofacial bone defects assisted by ICP (iterative closest point) algorithm and normal people database,1
 111,IP9HNSDB,Local mechanical stresses can explain the mechanoregulation of bone healing after mandibular reconstruction: an in silico study,3
 112,KTS7Y4S6,Evaluation of mandibular changes after rapid maxillary expansion: a CBCT study in youngsters with unilateral posterior crossbite using a surface-to-surface matching technique,1
@@ -153,13 +151,12 @@
 152,CI6MMSH5,OpenMandible: An open-source framework for highly realistic numerical modelling of lower mandible physiology.,1
 153,23Y7ND62,Assessing the physical and mechanical properties of 3D printed acrylic material for denture base application,4
 154,3GB9RL4W,The role of cortical zone level and prosthetic platform angle in dental implant mechanical response: A 3D finite element analysis,3
-155,AP4P8U75,Morphology and mechanical performance of dental crown designed by 3D-DCGAN,3
 156,Q986RNC6,Accuracy of metal 3D printed frameworks for removable partial dentures evaluated by digital superimposition,2
 157,6GSLLXSS,Evaluation of the mechanical properties and fit of 3D-printed polyetheretherketone removable partial dentures,3
 158,CJ5Q5P3J,Establishment of optimal variable elastic modulus distribution in the design of full-crown restorations by finite element analysis,3
 159,MIIDKKPB,Trueness of stereolithography ZrO2 crowns with different build directions,2
 160,QFFZ2SWF,Finite element analysis of the effect of framework materials at the bone-implant interface in the all-on-four implant system.,3
-161,KXVDKKYK,A new way of analyzing tooth movement using universal coordinate system geometry single point superposition in a 3D model.,1
+161,KXVDKKYK,A new way of analyzing tooth movement using universal coordinate system geometry single point superposition in a 3D model.,4
 162,HDYG8L7N,Unleashing the potency of multi-segmental DCIA flap in mandibular reconstruction with the aid of virtual surgery-A retrospective cohort study,1
 163,P2RSUDHI,Machine learning assessment of dental age classification based on cone-beam CT images: a different approach.,1
 164,SYGM4R6E,Morphological variation of gubernacular tracts for permanent mandibular canines in eruption: a three-dimensional analysis,1
@@ -177,14 +174,14 @@
 176,GMQCCFR9,Developing an Artificial Intelligence Solution to Autosegment the Edentulous Maxillary Bone for Implant Planning.,1
 177,P3IE33LP,Evaluation of the Influence of Build Orientation on the Surface Roughness and Flexural Strength of 3D-Printed Denture Base Resin and Its Comparison with  CAD-CAM Milled Denture Base Resin.,3
 178,S4MRIA3P,Mechanical Response of PEKK and PEEK As Frameworks for Implant-Supported Full-Arch Fixed Dental Prosthesis: 3D Finite Element Analysis.,3
-179,3ZVZI7FS,Design of an interactive system for access cavity assessment: A novel feedback tool for preclinical endodontics,2
-180,AIZ65U9H,Integrating Digital Feedback Into Competency-Based Medical Education for Crown Preparation Skill Acquisition: A Pre-Post Study of Dental Interns in Taiwan,2
+179,3ZVZI7FS,Design of an interactive system for access cavity assessment: A novel feedback tool for preclinical endodontics,1
+180,AIZ65U9H,Integrating Digital Feedback Into Competency-Based Medical Education for Crown Preparation Skill Acquisition: A Pre-Post Study of Dental Interns in Taiwan,1
 181,KYG8D3UF,Development of a Quantitative Method to Assess Dental Students' Manual Dexterity in Tooth Cavity Preparation,2
 182,TWGZIE88,The accuracy of automated facial landmarking - a comparative study between Cliniface software and patch-based Convoluted Neural Network algorithm.,1
 183,5V4M8IQL,A 3-D Finite Element Analysis of a Single Implant Retained Overdenture Reinforced with Short Versus Long Frameworks.,3
 184,8ZIRPRCJ,Secondary Mandible Reconstruction with Computer-Assisted-Surgical Simulation and Patient-Specific Pre-Bent Plates: The Algorithm of Virtual Planning and Limitations Revisited,1
-185,8LJI9ZZH,Effect of Mandibular Advancement on Condylar Remodelling of Class II Malocclusion Adolescent Patients With or Without Anterior Disc Displacement: A Retrospective Study,2
-186,9DHRAUNV,Precision and Efficacy of Digital Technology in Orthognathic Surgery for Facial Asymmetry Correction: A Quantitative Analysis,2
+185,8LJI9ZZH,Effect of Mandibular Advancement on Condylar Remodelling of Class II Malocclusion Adolescent Patients With or Without Anterior Disc Displacement: A Retrospective Study,1
+186,9DHRAUNV,Precision and Efficacy of Digital Technology in Orthognathic Surgery for Facial Asymmetry Correction: A Quantitative Analysis,1
 187,6WML986Q,Digital Hybrid Model Preparation for Virtual Planning of Reconstructive Dentoalveolar Surgical Procedures,1
 188,2MUY3JET,Automated reconstruction: Predictive models based on facial morphology matrices.,1
 189,64V3G83K,Three-dimensional superimposition of digital models for individual identification,2
@@ -194,7 +191,6 @@
 193,3DULHY4P,"In-House, Open-Source 3D-Software-Based, CAD/CAM-Planned Mandibular Reconstructions in 20 Consecutive Free Fibula Flap Cases: An Explorative Cross-Sectional Study With Three-Dimensional Performance Analysis",1
 194,K7USC6AL,A Comparative Study on a Novel Fibula Malleolus Cap to Increase the Accuracy of Oncologic Jaw Reconstruction,1
 195,3KLNEKRB,Realizing in-house algorithm-driven free fibula flap set up within 24 hours: a pilot study evaluating accuracy with open-source tools,1
-196,HTRWWCZV,Virtual surgical planning for maxillary reconstruction with the scapular free flap: An evaluation of a simple cutting guide design,1
 197,R8BYGXA2,Developing an Interactive Computer Program for Integrated Dental Education.,4
 198,2N5V8KH4,Validation of three-dimensional facial imaging captured with smartphone-based photogrammetry application in comparison to stereophotogrammetry system,1
 199,3TBNKUQA,Initial implementation of surgical guide design utilizing digital medicine for lateral orbital decompression surgery,1
@@ -217,33 +213,30 @@
 216,PRJIHEU3,Reconstruction of dental roots for implant planning purposes: a feasibility study,1
 217,NYZNSSTW,Computer-aided design and fabrication of nasal prostheses: a semi-automated algorithm using statistical shape modeling,4
 218,9NDT7NR8,Development of a maxillofacial virtual surgical system based on biomechanical parameters of facial soft tissue,1
-219,8FWPXUE2,Depth-based registration of 3D preoperative models to intraoperative patient anatomy using the HoloLens 2,2
+219,8FWPXUE2,Depth-based registration of 3D preoperative models to intraoperative patient anatomy using the HoloLens 2,1
 220,TGY9GAAH,Accuracy of imaging software usable in clinical settings for 3D rendering of tooth structures.,1
 221,XMP5NQCB,Designing an occlusal appliance digital protocol using an open-source 3D modeling software program: a technical report.,4
-222,WYM2M69G,First steps of a digital workflow to build up a virtual articulator using open-source Autodesk Meshmixer software,4
+222,WYM2M69G,First steps of a digital workflow to build up a virtual articulator using open-source Autodesk Meshmixer software,2
 223,4NP6UKJF,Accuracy of intraoral scanners in the cleft anatomy of neonates,2
 224,QQZNUG9U,3D printing in endodontics: report of three clinical cases with innovative approaches,1
 225,HQTBY7E3,Establishment and evaluation of a 3D quantitative analysis method for dental plaque based on an intraoral scanner technique,1
 226,LUDVB4UY,Three-Dimensional Comparison of the Maxillary Surfaces through ICP-Type Algorithm: Accuracy Evaluation of CAD/CAM Technologies in Orthognathic Surgery.,2
 227,43K9BQWT,Impacts of Thresholds of Gray Value for Cone-Beam Computed Tomography 3D Reconstruction on the Accuracy of Image Matching with Optical Scan,2
-228,RXAH2VQD,Marker-free registration for intraoperative navigation using the transverse palatal rugae,2
+228,RXAH2VQD,Marker-free registration for intraoperative navigation using the transverse palatal rugae,1
 229,6B57AE6C,The development of computer-aided patient-specific template design software for 3D printing in cranio-maxillofacial surgery,1
 230,S299EA4M,Automated calculation of ontology-based planning proposals: An application in reconstructive oral and maxillofacial surgery,1
 231,EUTQFE9J,A Systematic Study of Restorative Crown-Materials Combinations for Dental Implants: Characterization of Mechanical Properties under Dynamic Loads,3
 232,2TIWQGZY,Mandibular bone remodeling around osseointegrated functionally graded biomaterial implant using three dimensional finite element model,3
-233,BYIE23L8,Biomechanical behavior of temporomandibular joint movements driven by mastication muscles,3
 234,VLH4HX4X,Three-Dimensional Evaluation of the Accuracy of Zygomatic Implant Placement Through an In-House Fully Guided Approach.,4
-235,CZB4EPYR,Influence of Different Fabrication Techniques on the Accuracy of Radiographic Scan Templates in Cases of Full-Arch Computer-Guided Implant Placement: An In Vitro Study,2
 236,EW7489ZA,"Virtual Implant Planning and Surgical Guide for Single Implant Placement Fabricated from a Digital Diagnostic Cast, 2D Radiographic Imaging, and an Open-Source Program: A Dental Technique",1
 237,5VMVSI6N,"Comparison of Stress Distribution Among Standard Dental Implants Placed in Grafted Bone, Zygomatic Implants, and Subperiosteal Implants in the Atrophic Edentulous Maxilla: 3D Finite Element Analysis",3
 238,K9F3VXCV,Precise maxillectomy reconstruction with a scapula flap using novel in-house 3D-printed surgical guides.,1
 239,2TTJ5J6D,New method for analysing spatial relationships of facial muscles on MRI: a pilot study,1
-240,L3AXKYYL,Registration of magnetic resonance and computed tomography images in patients with oral squamous cell carcinoma for three-dimensional virtual planning of mandibular resection and reconstruction,2
 241,TCEB4QZU,An innovative AI-based dual segmentation application for head surgery,1
 242,7GRJAY7C,Computer-assisted surgery with markerless augmented reality for the surgical removal of mandibular odontogenic cysts: report of two clinical cases,1
 243,CA3MCA2T,Soft tissue-based registration of intraoral scan with cone beam computed tomography scan,2
 244,VF5QRJ45,Three-dimensional evaluation of tooth preparation forms in paediatric zirconia crowns: An in vitro study,1
-245,QQ6NHWZM,Regenerative Orthodontics: GBR and Corticotomy to Stretch the Limits of Orthodontic Treatment,2
+245,QQ6NHWZM,Regenerative Orthodontics: GBR and Corticotomy to Stretch the Limits of Orthodontic Treatment,1
 246,3L3AZP53,"WEAR, FATIGUE, AND FRACTURE RESISTANCE OF DIFFERENT MONOLITHIC CAD/CAM ONLAYS AS ABUTMENTS FOR ACETAL RESIN OR COBALT-CHROMIUM REMOVABLE PARTIAL DENTURE  FRAMEWORKS.",3
 247,ZBFWEZCA,Digital Gothic Arch Tracing Device with Open- Source Software for CAD/CAM Denture Fabrication.,4
 248,PNUIRE9F,Effect of Using Cheek Retractors on Patient Satisfaction and Trueness of Peripheral Borders in Maxillary Digital Scans for Totally Edentulous Patients: An  In Vivo Study.,2
@@ -251,10 +244,10 @@
 250,LRXPJYLH,Accuracy of Four Different Intraoral Scanners According to Different Preparation Geometries,2
 251,RIBUBPAA,Investigation of Stress Distribution Between Two Different Implant Concepts in Implant-Supported Maxillary Prostheses with Different Framework Materials: A Finite Element Study,3
 252,QJDV5PK4,Biomechanical Performance of PEEK and Graphene-Modified PMMA as Telescopic Removable Partial Denture Materials: A Nonlinear 3D Finite Element Analysis,3
-253,Q68ZEUCG,Voxel-based superimposition of Cone Beam CT scans for orthodontic and craniofacial follow-up: Overview and clinical implementation.,2
+253,Q68ZEUCG,Voxel-based superimposition of Cone Beam CT scans for orthodontic and craniofacial follow-up: Overview and clinical implementation.,1
 254,AJW3ZDYY,Mandibular asymmetry retreatment with minimal presurgical orthodontic preparation and fully customized lingual orthodontics: A case report with new possibilities  using blender open-source software.,1
 255,SILBC2M4,A study on the association between the inferior nasal turbinate volume and the maxillary sinus mucosal lining using cone beam tomography,1
-256,XG3GHLVR,Enhancing skeletal stability and Class III correction through active orthodontist engagement in virtual surgical planning: A voxel-based 3-dimensional analysis,2
+256,XG3GHLVR,Enhancing skeletal stability and Class III correction through active orthodontist engagement in virtual surgical planning: A voxel-based 3-dimensional analysis,1
 257,EQ8LE4IL,Computer-aided design and fabrication of statistically shaped nasal prostheses: A feasibility study,1
 258,IDQSDLWM,Finite-Element Analysis of the Effect of Utilizing Various Material Assemblies in “All on Four” on the Stresses on Mandible Bone and Prosthetic Parts,3
 259,IUL8I974,Effect of internal structures on the accuracy of 3D printed full-arch dentition preparation models in different printing systems,2
@@ -275,23 +268,22 @@
 274,XRXG22EC,Correlation Analysis of Nasal Septum Deviation and Results of AI-Driven Automated 3D Cephalometric Analysis,1
 275,EN8V4LGH,Accurate Bracket Placement with an Indirect Bonding Method Using Digitally Designed Transfer Models Printed in Different Orientations-An In Vitro Study,2
 276,7N57MWGV,Automatic Segmentation of the Nasolacrimal Canal: Application of the nnU-Net v2 Model in CBCT Imaging,1
-277,L5U9ITAK,Early Placement of Patient-Specific One-Piece Drill-Free Fully Digital Designed Dental Implants: A Feasibility Study,4
+277,L5U9ITAK,Early Placement of Patient-Specific One-Piece Drill-Free Fully Digital Designed Dental Implants: A Feasibility Study,1
 278,WYDE6M86,A 3-D Finite Element Analysis of Stress Distribution on Implant-supported Fixed Prosthesis with Four Different Commercially Available Implant Systems.,3
 279,L8M7M2BX,Endodontic Treatment of a Molar with Peculiar Anatomy: Case Study with CBCT and 3D Printed Model.,1
 280,5TGPGAFM,Comparative Evaluation of Stress Distribution around Various Threaded Implants with and without Platform Switch: A 3-D Finite Element Analysis.,3
 281,Z2SBK7IA,Patient-Specific Implant Customization for Treatment of Internal Orbital Fractures Using Office-Based Three-Dimensional Printing.,1
 282,2TJBVIZP,Using 3D Printing and Mirror Image Modeling in Orbital Floor Reconstruction.,1
-283,2AL8ZQJG,Using a New Deep Learning Method for 3D Cephalometry in Patients With Cleft Lip and Palate.,1
 284,VPLLGW2S,Volumetric and Morphological Analysis of Mandibular Condyles of Angle Class 2 and 3 Malocclusion Patients,1
 285,9HL5KCJ3,Fully Digital Workflow for an Immediate Implant-Retained Prosthesis Following Maxillectomy Resection Surgery,1
 286,5SW9J4UC,Biomechanical Behavior of Different Distributions of Zygoma and Pterygoid Implants in Rehabilitation of Severely Atrophic Posterior Maxilla: A 3D Finite Element Analysis,3
 287,SW2VBSEU,Facial asymmetry in syndromic craniosynostosis patients undergoing midface surgery compared to a large general population.,1
 288,K7WRBECT,Postoperative assessment of forehead contouring in facial feminization surgery,4
 289,VPIYMEQ5,A portable mixed reality navigation system for oral and maxillofacial surgery: Design and preliminary clinical evaluation,1
-290,46CXKFWE,AI-assisted Software Development in Digital Dentistry: A Technical Innovation Report with Three Open-Source Applications.,2
+290,46CXKFWE,AI-assisted Software Development in Digital Dentistry: A Technical Innovation Report with Three Open-Source Applications.,1
 291,UI48XFYD,A comparative analysis of soft tissue volumetric alterations utilizing root mean square and positive and negative average calculations through two software.,1
 292,TQZ3FUDA,Automated orofacial virtual patient creation: A proof of concept.,1
-293,Y6BWB87N,Accuracy of a Novel Semi-Autonomous Robotic-Assisted Surgery System for Single Implant Placement: a Case Series.,2
+293,Y6BWB87N,Accuracy of a Novel Semi-Autonomous Robotic-Assisted Surgery System for Single Implant Placement: a Case Series.,1
 294,E39JLY9S,Effect of the number and distribution of fiducial markers on the accuracy of robot-guided implant surgery in edentulous mandibular arches: An in vitro study.,1
 295,XK8P9LMU,Application of the virtual-fit method for fixed complete denture cases designed on intraoral scans: Effect of cement spacing.,2
 296,8KHY7GJA,Accuracy of single implant scans with a combined healing abutment-scan body system and different intraoral scanners: An in vitro study.,2
@@ -299,20 +291,17 @@
 298,7TRUUDTS,Accuracy of conventional impressions and digital scans for implant-supported fixed prostheses in maxillary free-ended partial edentulism: An in vitro study.,2
 299,AN569QGJ,Effect of auxiliary geometric devices on the accuracy of intraoral scans in full-arch implant-supported rehabilitations: An in vitro study.,2
 300,JR957DQR,Chairside virtual patient protocol. Part 1: Free vs Guided face scan protocol.,2
-301,45ZDRSPX,Feasibility and accuracy of a partial point cloud registration method for transoral robot-assisted surgery of zygoma fracture: A phantom study,2
-302,DXKTSK7K,Artificial intelligence and augmented reality for guided implant surgery planning: A proof of concept,1
+301,45ZDRSPX,Feasibility and accuracy of a partial point cloud registration method for transoral robot-assisted surgery of zygoma fracture: A phantom study,1
 303,JCMKQXDT,"Comparison of the accuracy of static and dynamic computer-assisted implant surgery in extraction sockets, encased healed sites, and distal extension: an in vitro study",2
 304,B88UY5CW,Retentive design of a small surgical guide for implant surgery: An in-vitro study,2
 305,KI9W5W7K,Segmentation of the upper airway using deep learning - nnUNet,1
 306,YCC6S4PK,"An alternative approach to code, store, and regenerate 3D data in dental medicine using open-source software: A scripting-based technique",2
 307,AXSX89GF,DentalSegmentator: Robust open source deep learning-based CT and CBCT image segmentation,1
 308,ITMJC47T,Influence of three coded healing abutment design on intraoral scan accuracy: a comparative in vitro study,2
-309,4BWKTZSG,Explainable artificial intelligence to quantify adenoid hypertrophy-related upper airway obstruction using 3D Shape Analysis,1
 310,VY5CRRHN,Accuracy of dental implant placement using static versus dynamic computer-assisted implant surgery: An in vitro study,4
 311,SE34LAZ9,Risk assessment of inferior alveolar nerve injury after wisdom tooth removal using 3D AI-driven models: A within-patient study,1
 312,LEAIKBNU,Effect of triangular mesh resolution on the geometrical trueness of segmented CBCT maxillofacial data into STL format,4
 313,7CLZIHKA,Complete arch implant capture using a photogrammetry algorithm and smartphone app: An in vitro study,4
-314,KTMFTBUV,Chairside virtual patient protocol. Part 3: In vitro accuracy of a digital facebow,4
 315,2FFUFDEY,Adaptation of maxillary removable partial denture frameworks fabricated with a direct digital workflow: A randomized crossover clinical trial,2
 316,V2HXN7RX,Influence of the dental arch and number of cutting-off and rescanning mesh holes on the accuracy of implant scans in partially edentulous situations,2
 317,RFBGE32H,Enhancing dental education with a 3D point cloud comparison and augmented reality for auto-evaluation of fixed prosthodontic practice: An in vitro study,2
@@ -325,7 +314,7 @@
 324,X97T8NRA,Intelligent Virtual Dental Implant Placement via 3D Segmentation Strategy,1
 325,KCI2D4H9,Effect of three different veneering techniques on the stress distribution and in vitro fatigue behavior of core-veneer all-ceramic fixed partial dentures.,3
 326,4WXYA3TN,Evaluation of stress distribution in and around dental implants using three different implant-abutment interfaces with platform-switched and  non-platform-switched abutments: A three-dimensional finite element analysis.,3
-327,AGK8CVHH,Virtual 3D tooth creation for personized haptic simulation training in access cavity preparation.,4
+327,AGK8CVHH,Virtual 3D tooth creation for personized haptic simulation training in access cavity preparation.,1
 328,UWH984BZ,The influence of pontic distribution on the marginal and internal gaps of CAD/CAM five-unit anterior zirconia framework.,4
 329,MY7LE3CF,Prediction of the bone volume for sinus augmentation through 3-dimensional analysis,1
 330,6CWVAMF6,Comparison of precision of implant placement between two different guided systems for static computer-assisted implant surgery: A simulation-based experimental study,4
@@ -337,13 +326,12 @@
 336,4S9PAY5N,Biomechanical effect of implant design on four implants supporting mandibular full-arch fixed dentures: In vitro test and finite element analysis,3
 337,ZAXSXJM9,Preclinical evaluation of a 3D-printed hydroxyapatite/poly(lactic-co-glycolic acid) scaffold for ridge augmentation,4
 338,QBWG7CKJ,The Integration of Micro-CT Imaging and Finite Element Simulations for Modelling Tooth-Inlay Systems for Mechanical Stress Analysis: A Preliminary Study,3
-339,QAMHCCD9,A Slicer-Independent Framework for Measuring G-Code Accuracy in Medical 3D Printing.,2
+339,QAMHCCD9,A Slicer-Independent Framework for Measuring G-Code Accuracy in Medical 3D Printing.,1
 340,Q36P232F,Development of Semi-Automatic Dental Image Segmentation Workflows with Root Canal Recognition for Faster Ground Tooth Acquisition.,1
 341,Y3QGEHSC,AI-Generated vs. Traditional STL Models in CBCT Imaging: A Pilot Study on Measurements Accuracy and Reliability,1
 342,3IABES8D,"Comparative evaluation to study the effect of implant support on complete fixed dental prosthesis fabricated with peek framework when implants placed in all-on-4  and all-on-6 situation, by strain gauge analysis and finite element analysis - An  in vitro study.",3
 343,EU82CKXQ,Analysis of micromovements and peri-implant stresses and strains around ultra-short implants - A three-dimensional finite-element method study.,3
 344,RSUECYHG,Effect of Different Restorative Materials on Stress Distribution around Dental Implants.,3
-345,IM5S2DUC,Finite Element Analysis: Connector Designs and Pontic Stress Distribution of Fixed Partial Denture Implant-Supported Metal Framework.,3
 346,2YGJ6PCB,Evaluation of Stress in the Maxillary Complex of a Unilateral Cleft Lip and Palate on Simulated Occlusal Loading Using Finite Element Analysis.,3
 347,BBZVVUEG,Stress distribution and axial force under different filing parameters during root canal preparation: An in vitro FEA and experimental study.,3
 348,G2CIWA2W,Biomechanical simulation of segmented intrusion of a mandibular canine using Robot Orthodontic Measurement & Simulation System (ROSS),3
@@ -352,26 +340,21 @@
 351,SQ3JDDN7,PowerScope 2 functional appliance: A 3D finite element simulation of its action on the mandible.,3
 352,ZF8KYU3K,Stress distribution in endodontically treated external cervical resorption lesions restored with MTA and biodentine - A finite element analysis.,3
 353,J277RC4P,Effect of Different Implant-Abutment Mismatches on Stress Distribution: A 3-Dimensional Finite Element Study,3
-354,M78JJLDC,Patient-Specific SubperiostealTitanium Implant for Maxillary Reconstruction Following Oncologic Resection: A One-Year Follow-Up Case Report,4
-355,R3X7T5XC,Fixation Pins Increase the Accuracy of Implant Surgery in Free-End Models: An In Vitro Study,2
-356,9KI3DYAU,Virtually-Planned Orthognathic Surgery Achieves an Accurate Condylar Position,1
+354,M78JJLDC,Patient-Specific SubperiostealTitanium Implant for Maxillary Reconstruction Following Oncologic Resection: A One-Year Follow-Up Case Report,1
 357,WY7HU9GF,CAD-CAM for removable partial denture fabrication after marginal mandibulectomy based on a well-adjusted pre-existing denture.,4
 358,ESG5XPH2,Three-dimensional evaluation of maxillary second molar position in untreated patients with normal occlusion,1
-359,ZV568RJY,A Novel Digital Technique for Measuring the Accuracy of an Indirect Bonding Technique Using Fixed Buccal Multibracket Appliances,2
+359,ZV568RJY,A Novel Digital Technique for Measuring the Accuracy of an Indirect Bonding Technique Using Fixed Buccal Multibracket Appliances,4
 360,36T3IZ5W,Accuracy of Three-Dimensional Soft-Tissue Prediction Considering the Facial Aesthetic Units Using a Virtual Planning System in Orthognathic Surgery,1
 361,C465U7B6,Computer-aided design and 3D fabrication of a segmented silicone obturator-RPD prosthesis for rehabilitating maxillary defects.,4
-362,RDSAFSUS,Creating a digital duplicate denture file using a desktop scanner and an open-source software program: A dental technique.,1
 363,EW2C8XGG,Accuracy of impressions for multiple implants: A comparative study of digital and conventional techniques.,2
-364,SHU8ZH2B,Fully digital workflow for duplicating clasp-retained removable partial dentures using three-dimensional printing: A clinical report.,4
-365,26W6AMTX,Three-dimensional macroscopical quantification of plaque accumulation on implant-supported fixed complete dental prostheses surfaces: A methodological  pilot study.,1
+364,SHU8ZH2B,Fully digital workflow for duplicating clasp-retained removable partial dentures using three-dimensional printing: A clinical report.,2
+365,26W6AMTX,Three-dimensional macroscopical quantification of plaque accumulation on implant-supported fixed complete dental prostheses surfaces: A methodological  pilot study.,4
 366,JVZTWR93,Scanning accuracy of nondental structured light extraoral scanners compared with that of a dental-specific scanner.,2
 367,R7GEJ225,Effect of scan body designs and internal conical angles on the 3-dimensional accuracy of implant digital scans.,2
 368,G3EFXBN7,Does partial adhesive preparation design and finish line depth influence trueness and precision of intraoral scanners?,2
 369,Q7HRL8QA,Effect of splinting scan bodies on the trueness of complete arch digital implant scans with 5 different intraoral scanners.,2
 370,9SDX4TPK,Accuracy of scanning using photogrammetry and reverse scan for complete arch implant-supported prostheses: An in vitro comparative study.,2
 371,LRABR3D6,Accuracy evaluation of dual-function scan body for recording complete arch implant-supported prostheses.,2
-372,5WZYNINZ,Surgical guides for flapless dental implant placement and immediate definitive prosthesis installation by using selective laser melting and sintering for 3D metal and polymer printing: A clinical report,1
-373,RVS3GX4D,Dental biomechanics of root-analog implants in different bone,3
 374,9Q6DIK59,Design and fabrication of an interim fi xed restoration with an open-source nondental CAD software program and additive manufacturing: A technical report,4
 375,F54P2T5S,Designing a complete-arch digital trial tooth arrangement for completely edentulous patients by using an open-source CAD software program: A dental technique,1
 376,SA3TBA8Z,Accelerated denture base festooning using a free 3D modeling computer program: A dental technique,4
@@ -389,7 +372,7 @@
 388,DQD774W7,Three-dimensional in vivo and finite element analyses of peri-implant bone remodeling after superstructure placement,3
 389,T3M3ZIE9,Influence of abutment types on the success of two-unit implant-supported fixed dental prostheses: A three-dimensional finite element analysis and fatigue test combined with microleakage evaluation,3
 390,J4KXNK2R,An integrated hollow bulb obturator prosthesis with a metal framework for a soft palate defect fabricated by multiple digital techniques,2
-391,2KUMDHYG,Use of intraoral scan for implant-supported dental prosthesis to design and fabricate a CAD -CAM veri fi cation device: A dental technique,4
+391,2KUMDHYG,Use of intraoral scan for implant-supported dental prosthesis to design and fabricate a CAD -CAM veri fi cation device: A dental technique,2
 392,HHBRBZMJ,Clinical evaluation of the precision of interocclusal registration by using digital and conventional techniques,2
 393,VIMM38A6,Verification of a digital approach for three-dimensional evaluation of marginal and internal fit,2
 394,J2RIBVBJ,"Accuracy of registration between digitized extraoral scan bodies and virtual casts: Effect of the edentulous area, tooth anatomy, and registration method",2
@@ -397,7 +380,7 @@
 396,JJVILXDI,Creating a 3D diagnostic cast with realistic tooth shade and translucency using an open source nondental CAD software program: A dental technique,4
 397,PQUU6GDK,Jaw motion tracking with open-source tools: A dental technique,1
 398,A89XJPGS,Effect of the CBCT data segmentation threshold on registration accuracy with surface scanning,2
-399,9CLL4MDW,Accuracy of Implant Placement Position Using Nondental Open-Source Software: An In Vitro Study.,2
+399,9CLL4MDW,Accuracy of Implant Placement Position Using Nondental Open-Source Software: An In Vitro Study.,1
 400,749LIY2T,Effect of Scanner Type and Scan Body Location on the Accuracy of Mandibular Complete-Arch Digital Implant Scans: An In Vitro Study.,2
 401,VQI8ZHBV,Best-Fit Algorithm Influences on Virtual Casts' Alignment Discrepancies.,2
 402,7DUXHX7E,Digital Workflow for Establishing the Posterior Palatal Seal on a Digital Complete Denture,4
@@ -405,11 +388,11 @@
 404,TD2LKENZ,Effect of customized abutment taper configuration on bone remodeling and peri-implant tissue around implant-supported single crown: A 3D nonlinear finite element study,3
 405,4JY485Q3,Biomechanical evaluation of customized root implants in alveolar bone: A comparative study with traditional implants and natural teeth,3
 406,SXDKKLNE,Implant-Abutment Discrepancy Before and After Acrylic Resin Veneering of Complete-Arch Titanium Frameworks Manufactured Using Milling and Electron Beam Melting Technologies,2
-407,4HEU9QFR,Comparison of denture base adaptation between additive and conventional fabrication techniques,4
+407,4HEU9QFR,Comparison of denture base adaptation between additive and conventional fabrication techniques,2
 408,6EAY9ZAU,Accuracy of Digital Impressions at Varying Implant Depths: An In Vitro Study,2
 409,TMBZ6YS8,Accuracy of Guided Implant Surgery in 25 Edentulous Arches: A Laboratory Observational Study,2
 410,YSRNRCZ9,Influence of Liquid on the Tooth Surface on the Accuracy of Intraoral Scanners: An In Vitro Study,2
-411,Y2LB4NXX,Digital Duplication and 3D Printing for Implant Overdenture Fabrication,4
+411,Y2LB4NXX,Digital Duplication and 3D Printing for Implant Overdenture Fabrication,1
 412,EGCD2BWK,"Biomechanical Analysis of Different Framework Design, Framework Material and Bone Density in the Edentulous Mandible With Fixed Implant-Supported Prostheses: A Three-Dimensional Finite Element Study",3
 413,ARJBG6C9,Effect of different digital technology on the adaptation and retention of Co-Cr partial denture frameworks,2
 414,PJ6EWCT2,Effect of Internal Design Modification on the Mechanical Properties of Laser Sintered Cobalt-Chromium Multi-Unit Metal-Ceramic Frameworks,4
@@ -435,7 +418,7 @@
 434,VRFC6566,Advantages of a Training Course for Surgical Planning in Virtual Reality for Oral and Maxillofacial Surgery: Crossover Study,1
 435,IAAA5PCM,Efficacy of a Virtual 3D Simulation-Based Digital Training Module for Building Dental Technology Students' LongTerm Competency in Removable Partial Denture Design: Prospective Cohort Study,4
 436,EVIJIMCA,Comparison of dimensional accuracy between direct-printed and thermoformed aligners,2
-437,CMTY5QG7,"Comparative Error Analysis of 3D-Modeling, -Printing and - Scanning Methods Used in Orthodontics",2
+437,CMTY5QG7,"Comparative Error Analysis of 3D-Modeling, -Printing and - Scanning Methods Used in Orthodontics",1
 438,B5653MJF,Stress analysis and risk of failure during clenching in ceramic assembly models: 3-dimensional finite element analysis,3
 439,27WN5KMX,Novel three-dimensional methods to analyze the morphology of the nasal cavity and pharyngeal airway,1
 440,2JKFABNV,"Feasibility, trueness and precision of intraoral scanners in digitizing maxillectomy defects with exposed zygomatic implants in situ: An in vitro 3D comparative study",2
@@ -448,13 +431,13 @@
 447,4LLWL53K,Intraoral volume changes in relation to the hard tissue shape changes in asymmetric patients before and after orthognathic surgery- A retrospective CT study,1
 448,5KJ9ZCAV,The precision of gingival recession measurements is increased by an automated curvature analysis method,1
 449,VCEI47L3,Finite Element Analysis of Novaloc Attachments at Extreme Angulations and Arch Forms: A Specification Study,3
-450,7PML7Y2A,Fabrication of Customized dental guide by stereolithography method and evaluation of dimensional accuracy with artificial neural networks,2
+450,7PML7Y2A,Fabrication of Customized dental guide by stereolithography method and evaluation of dimensional accuracy with artificial neural networks,1
 451,4WWZ78KQ,Stress Distribution Pattern in Zygomatic Implants Supporting Different Superstructure Materials,3
 452,EEUPFIYZ,Biomechanical Comparison of Asymmetric Implant Configurations for All-on-Four Treatment Using Three-Dimensional Finite Element Analysis,3
 453,A4YJJ2FI,Unveiling Software Limitations in the Assessment of the Minimum Sectional Area and Volume in Cleft LIP and Palate Patients,1
 454,IIAXIP3S,Stress Distribution on Various Implant-Retained Bar Overdentures,3
 455,WA5FYPIY,Accuracy of Mandibular Removable Partial Denture Frameworks Fabricated by 3D Printing and Conventional Techniques,2
-456,BDYVLJ3U,Dimensional Accuracy of Different Three-Dimensional Printing Models as a Function of Varying the Printing Parameters,4
+456,BDYVLJ3U,Dimensional Accuracy of Different Three-Dimensional Printing Models as a Function of Varying the Printing Parameters,2
 457,GXJQYRBP,Optimization of Digital Light Processing Three-Dimensional Printing of the Removable Partial Denture Frameworks; The Role of Build Angle and Support Structure Diameter,2
 458,MRYJYM5I,Comparison of Implant Surgery Methods of Cortical Tapping and Cortical Widening in Bone of Various Density: A Three-Dimensional Finite Element Study,3
 459,ZKA8VNG5,Biomechanical Behavior of Different Framework and Superstructure Material Combinations in Two-Implant-Supported Four-Unit Prostheses: A Dynamic Finite Element Analysis,3
@@ -462,7 +445,7 @@
 461,AS7ZN4BZ,Assessment of Compatibility between Various Intraoral Scanners and 3D Printers through an Accuracy Analysis of 3D Printed Models,2
 462,DJZMFHEI,"FEA Comparison of the Mechanical Behavior of Three Dental Crown Materials: Enamel, Ceramic, and Zirconia",3
 463,WYNW8VHR,Optimization of CBCT data with image processing methods and production with fused deposition modeling 3D printing,1
-464,GIPQHWGT,Development and validation of a 3D anthropomorphic phantom for dental CBCT imaging research,2
+464,GIPQHWGT,Development and validation of a 3D anthropomorphic phantom for dental CBCT imaging research,1
 465,8X3LL8Z8,Comparative Analysis of Fused Deposition Modeling and Digital Light Processing Techniques for Dimensional Accuracy in Clear Aligner Manufacturing,2
 466,8GU9PNPM,Influence of Framework Material and Abutment Configuration on Fatigue Performance in Dental Implant Systems: A Finite Element Analysis,3
 467,WSCIJHCB,Postoperative facial appearance of patients with extensive oral squamous cell carcinoma can be adequately preserved with in?house virtually planned mandibular  reconstruction.,1
@@ -496,14 +479,13 @@
 495,CHPWA376,Effect of supporting implants inclination on stability of fixed partial denture: A finite element study,3
 496,YPG9NYLS,Biomechanical evaluation of stress distributions at the implant-abutment complex and peri-implant bone around mandibular dental implants with different neck geometries and inclinations,3
 497,VEG8UPY6,Three-dimensional analysis of reconstructed skulls using three different open-source software versus commercial software,1
-498,6RH7TWR6,Design of patient specific basal dental implant using Finite Element method and Artificial Neural Network technique,3
 499,PKILU3V6,A Case Report of Zygomatic Fracture Reconstruction: Evaluation with Orbital Measurements and Models Registration,1
 500,3PAYNYFP,An integration protocol for aligning intraoral scans to facial scans using the nasal geometry reference in a fully dentate patient.,2
 501,Z4PR8PUL,Novel 3D segmentation for reliable volumetric assessment of the nasal airway: a CBCT study,1
 502,AZCWGFVM,Workflow of digitally guided direct composite resin restorations using open source software and 3D printing: a clinical technique,4
 503,N6QYS54F,Digital fabrication of removable partial dentures made of titanium alloy and zirconium silicate micro-ceramic using a combination of additive and subtractive manufacturing technologies,4
 504,LRM3CUTM,An unusual case of dens invaginatus on a mandibular second molar: a case report.,1
-505,UN8WM3ED,Cutting guides in mandibular tumor ablation: Are we as accurate as we think?,2
+505,UN8WM3ED,Cutting guides in mandibular tumor ablation: Are we as accurate as we think?,1
 506,HIA7QIPW,Effect of full arch two scanning techniques on the accuracy of overdenture conventional and CAD/CAM Co-Cr bars.,2
 507,LVQV6BQX,Convolutional mesh autoencoders for the 3-dimensional identification of FGFR-related craniosynostosis.,1
 508,LFMJ4JFT,Influence of 3D printing angles on the accuracy of indirect adhesion transfer models: an in vitro study.,2
@@ -515,7 +497,7 @@
 514,D4HHNVLC,Three-dimensional semi-automated volumetric assessment of the pulp space of teeth following regenerative dental procedures,1
 515,AR2J5ZEV,Canal-Net for automatic and robust 3D segmentation of mandibular canals in CBCT images using a continuity-aware contextual network,1
 516,C6DR5SCA,Finite element analysis of welded titanium bar and poly ether ether ketone bar in maxillary full arch splinted interim prosthesis,3
-517,IPKJEC72,The impact of modifying 3D printing parameters on mechanical strength and physical properties in vat photopolymerisation,2
+517,IPKJEC72,The impact of modifying 3D printing parameters on mechanical strength and physical properties in vat photopolymerisation,4
 518,BQRVT8EM,3D assessment of the nasolabial region in cleft models comparing an intraoral and a facial scanner to a validated baseline,2
 519,2UMIFZRN,Development and virtual validation of a novel digital workflow to rehabilitate palatal defects by using smartphone-integrated stereophotogrammetry (SPINS),4
 520,U8JBS7DW,Interpretable artificial intelligence for classification of alveolar bone defect in patients with cleft lip and palate,1
@@ -531,7 +513,7 @@
 530,CEEZPM88,Application of Barophoresis in Chronic Generalized Periodontitis: a Mathematical Substantiation.,4
 531,SK5KLUVX,Finite Element Analysis of an Implant-Supported FDP with Different Connector Heights,3
 532,HJFRIAYZ,Evaluation on a teaching software for removable partial denture framework design.,4
-533,YMSMMVTX,Dimensional accuracy of medical models of the skull produced by three-dimensional printing technology by advanced morphometric analysis,2
+533,YMSMMVTX,Dimensional accuracy of medical models of the skull produced by three-dimensional printing technology by advanced morphometric analysis,1
 534,W9MD2UYS,Enhancing the accuracy of genioplasty using mixed reality and computer-aided design/manufacturing: a randomized controlled trial,1
 535,RTD3YEDF,Manufacturing accuracy and volumetric changes of stereolithography additively manufactured zirconia with different porosities,4
 536,PARZEQ25,Comparison of digital and conventional methods of fit evaluation of partial removable dental prosthesis frameworks fabricated by selective laser melting,2
@@ -551,7 +533,6 @@
 550,2JTAYJJD,REFERENCE AREAS SELECTION AFFECTS REGISTRATION OF AI-SEGMENTED MANDIBLES ACQUIRED WITH CBCT,2
 551,S4H5JVW3,Orthodontic treatment improves gingival morphological symmetry parameters: a retrospective study,1
 552,2XCE6F7N,Three-dimensional assessment of two different canine retraction techniques: a randomized split-mouth clinical trial,2
-553,QJSKYIQF,Fabrication of Metal-Reinforced Complete Dentures Using the CAD-CAM Technique,4
 554,7VD2J5PF,Biomechanical evaluation of a customized 3D-printed polyetheretherketone condylar prosthesis,3
 555,THQFPEYX,"Marginal and Internal Gaps, Surface Roughness and Fracture Resistance of Provisional Crowns Fabricated With 3D Printing and Milling Systems",4
 556,NKHLQW6Q,Finite element analysis of class II mandibular unilateral distal extension partial dentures,3
@@ -578,19 +559,19 @@
 577,S22NI99I,The impact of mixed reality training method on novice trainees of dental implants: an in vitro study,2
 578,7YA2AMRR,Sex and age biological variation of the mandible in a Portuguese population- a forensic and medico-legal approaches with three-dimensional analysis,1
 579,SJNPSVRX,Virtual reality and 3D printing in head and neck cancer: an educational experience,1
-580,AAF545N2,Evaluation of Root Angulations Through Panoramic Films Using Artificial Intelligence,2
+580,AAF545N2,Evaluation of Root Angulations Through Panoramic Films Using Artificial Intelligence,1
 581,YTX9I6KD,Precise sparse-view dental crown reconstruction via 3D Gaussian neural fields,4
 582,6P4BE843,Influence of age-related changes on crack growth trajectories and toughening mechanisms in human dentin,3
 583,LIFEJWBH,Combining 3D Multi-Object Reconstruction with Finite Element Analysis for Accurate Dental Modelling and Restoration,3
 584,KJ67GB6M,Lateral stress distribution analysis on hafnium metal bar for implant superstructure- A finite element analysis.,3
 585,ATX75SMI,Evaluation of trueness and precision of removable partial denture metal frameworks manufactured with digital technology and different materials,2
 586,SE8L9A5N,"Effect of implant number, attachment type, and framework material on stress distribution in mandibular overdentures: a finite element analysis",3
-587,2U8ZWJEZ,Accuracy evaluation of dental CBCT and scanned model registration method based on pulp horn mapping surface: an in vitro proof-of-concept,1
+587,2U8ZWJEZ,Accuracy evaluation of dental CBCT and scanned model registration method based on pulp horn mapping surface: an in vitro proof-of-concept,4
 588,96FVBXB8,Enlarge the Error Prediction Dataset in 3-D Printing: An Unsupervised Dental Crown Mesh Generator,4
-589,52HGP6QH,An application framework of 3D assessment image registration accuracy and untouched surface area in canal instrumentation laboratory research with micro-computed tomography,2
+589,52HGP6QH,An application framework of 3D assessment image registration accuracy and untouched surface area in canal instrumentation laboratory research with micro-computed tomography,1
 590,4JN55E2T,"Comparison between relining of ill-fitted maxillary complete denture versus CAD/CAM milling of new one regarding patient satisfaction, denture retention and adaptation",2
 591,69LQ9WZ4,Accuracy of Static Computer- Assisted Implant Placement in Posterior Edentulous Areas with Different Levels of Tooth- Support by Novice Clinicians.,2
-592,4SXNSXGG,Geometric accuracy of magnetic resonance imaging-derived virtual 3-dimensional bone surface models of the mandible in comparison to computed tomography and cone beam computed tomography: A porcine cadaver study,2
+592,4SXNSXGG,Geometric accuracy of magnetic resonance imaging-derived virtual 3-dimensional bone surface models of the mandible in comparison to computed tomography and cone beam computed tomography: A porcine cadaver study,1
 593,E84ZXP9F,Three-Dimensional Hemisided Analysis of the Pharyngeal Airway: A Novel Technical Strategy to Evaluate Asymmetric Remodeling After Orthognathic Surgery,1
 594,E3EJX7HU,Digital Workflow with Open-Source CAD-CAM Software Aimed to Design a Customized 3D Laser-Printed Titanium Mesh for Guided Bone Regeneration,4
 595,S2SASU6I,Evaluation of Zirconia and High Performance Polymer Abutment Surface Roughness and Stress Concentration for Implant-Supported Fixed Dental Prostheses,3
@@ -606,7 +587,7 @@
 605,RC9HDKWL,"Individual, High-Precision 3D Mandibular Model for Finite Element Analysis of Three-Unit Bridges: A Biomechanical Pilot Study.",3
 606,CLHU5JFE,"An open-source, three-dimensional growth model of the mandible.",1
 607,K9R7DQR7,"Effect of printing technology, layer height, and orientation on assessment of 3D-printed models.",2
-608,5Q98LR84,pH-responsive polydopamine-coated mesoporous silica nanoplatform integrated into 3D-printed PLA/nHA scaffolds for synergistic bone regeneration,2
+608,5Q98LR84,pH-responsive polydopamine-coated mesoporous silica nanoplatform integrated into 3D-printed PLA/nHA scaffolds for synergistic bone regeneration,1
 609,7IYSLJJL,"TIP, TORQUE & ROTATIONS: How accurately do digital superimposition software packages quantify tooth movement?",2
 610,BRDTGEI3,Dimensional measurement accuracy of 3-dimensional models from cone beam computed tomography using different voxel sizes,2
 611,BIJ37P6U,Digitally-driven optimization of intraoral water jet parameters for plaque removal: a personalized 3D-guided orthogonal study.,4
@@ -614,7 +595,7 @@
 613,27GSFABH,Complete 3D Kinematics Parameters of the Temporo-Mandibular Joints Using in Vivo Data Fusion,1
 614,F558I89A,A method based on 3D affine alignment for the quantification of palatal expansion,2
 615,8YNE4S72,The cumulative effect of error in the digital workflow for complete-arch implant-supported frameworks: An in vitro study,2
-616,9CQF4EX6,Automatic multi-class classification of 3D relationships between the mandibular third molar and canal on cone-beam computed tomography using a geometry-aware network,2
+616,9CQF4EX6,Automatic multi-class classification of 3D relationships between the mandibular third molar and canal on cone-beam computed tomography using a geometry-aware network,1
 617,CR3SB4FK,Fracture Resistance of Posterior Tooth-Supported Cantilever Fixed Dental Prostheses of Different Zirconia Generations and Framework Thicknesses: An In Vitro Study,4
 618,K82RU7NF,The effects of additive manufacturing technologies and finish line designs on the trueness and dimensional stability of 3D-printed dies,2
 619,SXVNEQGA,A Novel Guided Zygomatic and Pterygoid Implant Surgery System: A Human Cadaver Study on Accuracy.,1
@@ -630,7 +611,7 @@
 629,7G2A3A2R,Redefining MRI-Based Skull Segmentation Through AI-Driven Multimodal Integration.,1
 630,BTIMYQVX,Precision-optimized process control in DLP printing of ultra-thin zirconia prostheses: A multi-factor accuracy analysis,2
 631,JSU2KA77,Metal Organic Framework-Incorporated Three-Dimensional (3D) Bio-Printable Hydrogels to Facilitate Bone Repair: Preparation and In Vitro Bioactivity Analysis,4
-632,5LFW4IMR,"Influence of Framework Material on Stress, Fatigue, and Stability of “All-on-Four” System Components-Biomechanical Evaluation with Finite Element Analysis",3
+632,5LFW4IMR,"Influence of Framework Material on Stress, Fatigue, and Stability of “All-on-Four” System Components-Biomechanical Evaluation with Finite Element Analysis",2
 633,WMXWH3IN,A Machine Learning Pipeline for Cusp Height Prediction in Worn Lower Molars: Methodological Proof-of-Concept and Validation Across Homo,1
 634,DLN24UBD,Effect of Different CAD/CAM Milling and 3D Printing Digital Fabrication Techniques on the Accuracy of PMMA Working Models and Vertical Marginal Fit of PMMA Provisional Dental Prosthesis: An In Vitro Study,2
 635,I623BJYL,"Surgical Navigation, Augmented Reality, and 3D Printing for Hard Palate Adenoid Cystic Carcinoma En-Bloc Resection: Case Report and Literature Review",1
@@ -665,7 +646,7 @@
 664,4PBV2R5L,Comparative analysis of five AI platforms for mandibular canal segmentation on CBCT images,1
 665,CL73C5HV,Study on fracture behavior of molars based on three-dimensional high-precision computerized tomography scanning and numerical simulation,1
 666,W3DKWQAN,Clinical implementation of an EU MDR-compliant point-of-care manufacturing framework for patient-specific 3D-printed PEEK implants in craniomaxillofacial  reconstruction.,1
-667,WVD49PF9,Robot-assisted augmented reality navigation for osteotomy and personalized guide-plate in mandibular reconstruction: a preclinical study,4
+667,WVD49PF9,Robot-assisted augmented reality navigation for osteotomy and personalized guide-plate in mandibular reconstruction: a preclinical study,1
 668,NV8EMBKE,The accuracy of a novel image-guided hybrid robotic system for dental implant placement: An in vitro study.,1
 669,MVGIWU9B,AI-Assisted Identification of the Medial Lingual Foramen on CBCT: A Deep Learning Approach for Preoperative Implant Assessment.,1
 670,HCE22CUF,Oral-Anatomical Knowledge-Informed Semi-Supervised Learning for 3D Dental CBCT Segmentation and Lesion Detection,1
@@ -680,7 +661,7 @@
 679,QY8WZNYX,Digital Dental Biometrics for Human Identification Based on Automated 3D Point Cloud Feature Extraction and Registration,1
 680,YYC34XSZ,Fully Digital versus Conventional Workflows for Fabricating Posterior Three-Unit Implant-Supported Reconstructions: A Prospective Crossover Clinical Trial,2
 681,EC9P5DI3,In Vivo Assessment of SED: A Novel Biomechanical Indicator for Periodontal Tissue Remodeling in Clear Aligner Therapy,3
-682,QLSFY6I6,3D printing titanium grid scaffold facilitates osteogenesis in mandibular segmental defects,4
+682,QLSFY6I6,3D printing titanium grid scaffold facilitates osteogenesis in mandibular segmental defects,1
 683,X6MQB5ZG,"3D printed indirect bonding trays: transfer accuracy of bar vs shell design in a prospective, randomized clinical trial",2
 684,HSRHKBRU,Computational Evaluation of Stress Distribution in Endocrown-Restored Immature Mandibular Molars: A Finite Element Approach,3
 685,9SNK3E6R,Effect of Internal Structural Design on Stress Distribution in 3D-Printed Subperiosteal Implants Under Mechanical Loading,3
@@ -718,10 +699,10 @@
 717,3FJVJNIB,Impact of the superimposition reference area on intraoral scanning accuracy in a partially dentate maxilla.,2
 718,567Q4TW9,A customised 3D U-Net model for bifid mandibular canal segmentation and detection on CBCT: a diagnostic accuracy study,1
 719,UYKQ4QIQ,Clinical efficacy of early intervention timing for inversely impacted maxillary central incisors,1
-720,92FDR9R4,Impact of profile angle of CAD-CAM abutment on the marginal bone loss of implant-supported single-tooth posterior restorations,2
+720,92FDR9R4,Impact of profile angle of CAD-CAM abutment on the marginal bone loss of implant-supported single-tooth posterior restorations,4
 721,A2IQLI82,Biomechanical evaluation of prosthetic framework materials in subperiosteal implants: a finite element analysis,3
 722,9RK8X4SA,A 3D In-vitro model of the human dentine interface shows long-range osteoinduction from the dentine surface,4
-723,PWK5Z86Q,AI-driven automation of occlusal surface design in digital prosthodontics: a clinically validated workflow,2
+723,PWK5Z86Q,AI-driven automation of occlusal surface design in digital prosthodontics: a clinically validated workflow,1
 724,UVGSTG9C,Detecting Mandible Fractures in CBCT Scans Using a 3-Stage Neural Network.,1
 725,J4VD92PC,Digital model superimpositions: are different software algorithms equally accurate in quantifying linear tooth movements?,2
 726,U2VNRQWT,Accuracy of face scan-based virtual facebow records: A comparison between two registration methods,2
@@ -748,7 +729,7 @@
 747,DTQPUFEH,A finite element analysis of a dental implant with a conformal lattice structure: a parametric exploration under occlusal loading.,3
 748,9792KQV4,"Evaluation of the accuracy (trueness, precision) and processing time of different 3-dimensional CAD software programs and algorithms for virtual cast alignment.",2
 749,UKZFIWZJ,Three-Dimensional Printed Hydroxyapatite Bone Substitutes Designed by a Novel Periodic Minimal Surface Algorithm Are Highly Osteoconductive,4
-750,PKJDLVCU,Deep learning driven segmentation of maxillary impacted canine on cone beam computed tomography images,2
+750,PKJDLVCU,Deep learning driven segmentation of maxillary impacted canine on cone beam computed tomography images,1
 751,K8IC6T9C,A comparative study of bone remodeling around hydroxyapatite-coated and novel radial functionally graded dental implants using finite element simulation,3
 752,YUGFZPB8,Instantaneous and Markerless Registration for Mandible Reconstruction Robot With Fibular Holder,3
 753,WJH5GAGS,"Traditional, 2D and 3D Workflows: What Is Better for Aesthetic Rehabilitation of Superior Anterior Teeth?",4
@@ -763,7 +744,7 @@
 762,VTPR5HZL,Estimating Reference Shape Model for Personalized Surgical Reconstruction of Craniomaxillofacial Defects,1
 763,JANGC8LD,"Fractured Full-Arch Tooth-Supported Zirconia Bridge: Thin Design, Surface Damage, and Excessive Cement Layer Thickness.",2
 764,WMEDMW72,Influence of Transmucosal Contour on Peri-Implant Soft Tissue Dimensions: A Cross-Sectional Study in Posterior Single-Tooth Implants.,2
-765,JILIPTM5,The link between abutment configuration and marginal bone loss in subcrestally placed posterior implant-supported restorations,2
+765,JILIPTM5,The link between abutment configuration and marginal bone loss in subcrestally placed posterior implant-supported restorations,4
 766,WY9YT5C5,Predicting site-specific alveolar bone remodeling in class III decompensation: a preliminary study based on a data-driven RBF framework.,1
 767,LSHIDCRW,Objective characterization of dental occlusal and fissure morphologies: Method development and exploratory analysis,2
 768,NJ5KK25B,Effect of peri-implant bone resorption on mechanical stress in the implant body: In vivo measured load-based finite element analysis,3
@@ -785,7 +766,7 @@
 784,EW9LCFMA,A Smart Projective Imaging and Navigation System for Oral and Maxillofacial Surgery,1
 785,KY63Y6R9,Zirconia endocrown with intracanal extension and zi posts on maxillary molars: in silico study,3
 786,TZGXEUSU,Evaluation of the Retentive Forces from Removable Partial Denture Clasps Manufactured by the Digital Method,4
-787,KBURGWIJ,Fully automated 3D segmentation of periapical lesions on CBCT images using nnU-Net v2,2
+787,KBURGWIJ,Fully automated 3D segmentation of periapical lesions on CBCT images using nnU-Net v2,1
 788,JB6FVHV7,Age-related changes in the parotid gland: a computed tomography-based radiomics study.,1
 789,SB5HVH7V,Direction-oriented fiber guiding with a tunable tri-layer-3D scaffold for periodontal regeneration,4
 790,MTZIVEQB,Tissue surface adaptation and retention of digital obturator after one year of use,2
@@ -805,7 +786,7 @@
 804,ZFERNRSM,A novel method of 3D printing locating guide for abutment screw removal in cement- retained implant-supported prostheses,4
 805,PGF7LT48,Trueness of the apical and middle root portion segments of 3D-printed removable die and alveolar cast designs manufactured using stereolithographic 3D printing,2
 806,B3ERSAXL,"Noncarious cervical lesions in the aging population analyzed through digital scanning: occlusal risk factors, dimensions, and morphology",2
-807,RHIDMTCI,Efficacy of Submucosal Polydeoxyribonucleotide Injection after Impacted Mandibular Third Molar Extraction: A Randomized Controlled Trial,2
+807,RHIDMTCI,Efficacy of Submucosal Polydeoxyribonucleotide Injection after Impacted Mandibular Third Molar Extraction: A Randomized Controlled Trial,1
 808,JDYAQ7WP,Early-stage stability and degradation of patient-specific biodegradable 3D-printed implants for critical mandibular reconstruction,3
 809,GT74L8L4,Vertical and Horizontal Ridge Augmentation Using Customized Three-Dimensionally Printed Polycaprolactone Mesh in Atrophic Posterior Maxillae: A Case Report,4
 810,QAQKMGUW,Biomechanical Analysis of Different Pacifiers and Their Effects on the Upper Jaw and Tongue,3

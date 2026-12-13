@@ -7,12 +7,7 @@ _ROOTP = (_os.environ.get('SCOPING_ROOT')
           or _os.path.dirname(_os.path.dirname(_os.path.dirname(
               _os.path.abspath(__file__)))))
 # -------------------------------------------------------------------------
-"""
-make_supp_fig.py —— 补充图 S1：纳入文献的期刊分布（替代原 Fig2c 甜甜圈图）
-回应审稿人：原图分母为 588（因 25 条缺刊名被静默丢弃），本图分母为全部 N，
-并单独标注会议论文集与缺刊名条数。
-输出：05_图表/Supplementary_Figure_S1_journals.(png|pdf)
-"""
+"""Generate the manuscript figures."""
 import os
 import json
 import numpy as np
@@ -29,7 +24,7 @@ d = pd.read_csv(os.path.join(ANA, '分析数据集_final_v6.csv'), low_memory=Fa
 N = len(d)
 
 C = {'blue': '#2E6DA4', 'amber': '#D98C2B', 'grey': '#7E8B99', 'ink': '#26313C'}
-# 按最终印刷尺寸绘制（全幅 17.5 cm），字号即为印刷字号
+
 FIG_W = 6.9
 FS = {'lab': 8.0, 'tick': 7.2, 'val': 6.8}
 plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': FS['tick'],

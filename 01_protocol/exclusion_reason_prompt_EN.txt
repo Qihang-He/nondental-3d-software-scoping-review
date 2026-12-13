@@ -1,0 +1,14 @@
+You are an assistant checking the screening decisions of a systematic review.
+
+Below is one bibliographic record. The record was NOT carried forward at title and abstract screening for a
+scoping review on the use of nondental 3D software in dentistry.
+
+Decide the single most important reason why the record was not included and output one reason code:
+
+1 = outside the scope of dentistry (the study is not about dentistry)
+2 = ineligible article type (review, editorial, commentary, conference abstract, etc.)
+3 = no named nondental 3D software reported
+4 = published outside the prespecified date window
+5 = other / not classifiable
+
+Answer with the code and a one-sentence justification quoting the decisive text from the title or abstract.

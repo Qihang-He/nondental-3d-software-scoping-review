@@ -7,13 +7,7 @@ _ROOTP = (_os.environ.get('SCOPING_ROOT')
           or _os.path.dirname(_os.path.dirname(_os.path.dirname(
               _os.path.abspath(__file__)))))
 # -------------------------------------------------------------------------
-"""
-_tools_build_v4_dataset.py —— 合并 v3（566）与新增纳入记录，生成分析数据集 v4
-要点：
-  · 新增记录的全部字段与 v3 同列同名，取值口径一致
-  · 重新计算半年度区间 Half2
-  · 输出 分析数据集_final_v4.csv 与 变更日志_v3_to_v4.csv
-"""
+"""Build the included-study set and the PRISMA flow."""
 import os
 import re
 import ast
@@ -84,7 +78,7 @@ v3['_来源'] = '原始筛查'
 cols = list(dict.fromkeys(v3.columns.tolist() + ['_来源']))
 merged = pd.concat([v3[cols], newdf.reindex(columns=cols)], ignore_index=True)
 merged['序号'] = range(1, len(merged) + 1)
-merged['Archetype'] = None      # 随后重算
+merged['Archetype'] = None
 
 merged.to_csv(os.path.join(ANA, '分析数据集_final_v4.csv'), index=False,
               encoding='utf-8-sig')

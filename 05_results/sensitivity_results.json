@@ -1,0 +1,102 @@
+{
+ "missing": {
+  "Prosthodontics": {
+   "base": 38.00959232613909,
+   "low": 35.82834331337325,
+   "high": 38.12375249500998,
+   "mid": 36.94860279441119
+  },
+  "Oral and Maxillofacial Surgery": {
+   "base": 29.496402877697843,
+   "low": 27.944111776447105,
+   "high": 30.239520958083833,
+   "mid": 29.013473053892216
+  },
+  "Oral Implantology": {
+   "base": 19.06474820143885,
+   "low": 17.265469061876246,
+   "high": 19.06187624750499,
+   "mid": 18.11297405189621
+  },
+  "Orthodontics": {
+   "base": 17.026378896882495,
+   "low": 15.768463073852296,
+   "high": 17.564870259481037,
+   "mid": 16.637774451097805
+  },
+  "Oral and Maxillofacial Radiology": {
+   "base": 9.712230215827338,
+   "low": 8.682634730538922,
+   "high": 9.880239520958083,
+   "mid": 9.222255489021958
+  },
+  "Endodontics": {
+   "base": 4.796163069544365,
+   "low": 4.191616766467066,
+   "high": 5.089820359281437,
+   "mid": 4.620508982035928
+  },
+  "Periodontics": {
+   "base": 1.9184652278177459,
+   "low": 1.596806387225549,
+   "high": 2.198103792415156,
+   "mid": 1.8766467065868262
+  },
+  "Forensic Odontology": {
+   "base": 1.7985611510791366,
+   "low": 1.4970059880239521,
+   "high": 1.8962075848303392,
+   "mid": 1.6116766467065868
+  }
+ },
+ "conference": {
+  "Prosthodontics": {
+   "base_count": 317,
+   "base_pct": 38.00959232613909,
+   "new_count": 315,
+   "new_pct": 38.18181818181818
+  },
+  "Oral and Maxillofacial Surgery": {
+   "base_count": 246,
+   "base_pct": 29.496402877697843,
+   "new_count": 245,
+   "new_pct": 29.696969696969695
+  },
+  "Oral Implantology": {
+   "base_count": 159,
+   "base_pct": 19.06474820143885,
+   "new_count": 159,
+   "new_pct": 19.272727272727273
+  },
+  "Orthodontics": {
+   "base_count": 142,
+   "base_pct": 17.026378896882495,
+   "new_count": 139,
+   "new_pct": 16.848484848484848
+  },
+  "Oral and Maxillofacial Radiology": {
+   "base_count": 81,
+   "base_pct": 9.712230215827338,
+   "new_count": 79,
+   "new_pct": 9.575757575757576
+  },
+  "Endodontics": {
+   "base_count": 40,
+   "base_pct": 4.796163069544365,
+   "new_count": 40,
+   "new_pct": 4.848484848484849
+  },
+  "Periodontics": {
+   "base_count": 16,
+   "base_pct": 1.9184652278177459,
+   "new_count": 16,
+   "new_pct": 1.9393939393939394
+  },
+  "Forensic Odontology": {
+   "base_count": 15,
+   "base_pct": 1.7985611510791366,
+   "new_count": 14,
+   "new_pct": 1.696969696969697
+  }
+ }
+}

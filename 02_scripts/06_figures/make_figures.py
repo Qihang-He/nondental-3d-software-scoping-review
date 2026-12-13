@@ -7,12 +7,7 @@ _ROOTP = (_os.environ.get('SCOPING_ROOT')
           or _os.path.dirname(_os.path.dirname(_os.path.dirname(
               _os.path.abspath(__file__)))))
 # -------------------------------------------------------------------------
-"""
-make_figures_v3.py  —— R2 定稿图（v6；N = 853）
-设计原则：简洁、直观、全图统一配色与字号；去图表垃圾；直接标注数值。
-唯一数字来源：03_数据/08_分析用/统计核心_v6.json + 分析数据集_final_v6.csv
-输出：05_图表/Figure1_PRISMA ~ Figure5_contingency (.png 600dpi + .pdf)
-"""
+"""Generate the manuscript figures."""
 import os
 import ast
 import json
@@ -35,7 +30,7 @@ d = pd.read_csv(os.path.join(ANA, '分析数据集_final_v6.csv'), low_memory=Fa
 SW = pd.read_csv(os.path.join(ROOT, _os.path.join(_ROOTP, '03_数据'), '09_软件表', '软件类别与来源表.csv'))
 N = len(d)
 
-# ---------------- 统一视觉系统 ----------------
+
 C = {'blue': '#2E6DA4', 'blue_l': '#A8C4DE', 'teal': '#3F9C9C', 'teal_l': '#B2DBDB',
      'amber': '#D98C2B', 'amber_l': '#F2D6AE', 'coral': '#C0553F', 'coral_l': '#EBC4BA',
      'purple': '#6E5EA8', 'purple_l': '#CFC7E6', 'green': '#4C9366', 'green_l': '#BFDCCB',
@@ -43,11 +38,11 @@ C = {'blue': '#2E6DA4', 'blue_l': '#A8C4DE', 'teal': '#3F9C9C', 'teal_l': '#B2DB
 SEQ = [C['blue'], C['teal'], C['amber'], C['purple'], C['green'], C['coral']]
 SEQ_L = [C['blue_l'], C['teal_l'], C['amber_l'], C['purple_l'], C['green_l'], C['coral_l']]
 
-# ---------------- 印刷尺寸与字号 ----------------
-# Journal of Dentistry（Elsevier）：单栏 8.5 cm，通栏 17.5 cm。
-# 图件一律按**最终印刷尺寸**绘制，故此处字号即为印刷字号；最小不低于 6 pt 以保证可读。
-FIG_W = 6.9           # 通栏 17.5 cm
-FIG_W2 = 3.35         # 单栏 8.5 cm
+
+
+
+FIG_W = 6.9
+FIG_W2 = 3.35
 FS = {'panel': 8.5, 'lab': 8.0, 'tick': 7.2, 'val': 6.8, 'note': 6.5}
 
 plt.rcParams.update({
@@ -99,7 +94,7 @@ HALF = ['2020-H2', '2021-H1', '2021-H2', '2022-H1', '2022-H2', '2023-H1', '2023-
         '2024-H1', '2024-H2', '2025-H1', '2025-H2', '2026-H1']
 
 name2cat = dict(zip(SW['规范名称'], SW['类别']))
-FAMILY = {'MIP': 'Medical image\nprocessing', 'RE': 'Reverse engineering /\n3D reconstruction',
+FAMILY = {'MIP': 'Medical image\nprocessing', 'RE': 'Reverse engineering\nand metrology',
           'SIM': 'Engineering\nsimulation', 'GEN3D': 'General-purpose\n3D modelling',
           'CAD': 'Computer-aided\ndesign', 'AM': 'Additive\nmanufacturing',
           'SCI': 'Scientific computing\n/ visualisation', 'DICOM': 'DICOM\nviewers',
@@ -114,7 +109,7 @@ def fam_of(soft):
 
 
 # ==================================================================
-# Figure 1 — PRISMA 2020 流程图
+
 # ==================================================================
 def fig1():
     ch = json.load(open(os.path.join(ANA, 'PRISMA_链路_v2.json'), encoding='utf-8'))
@@ -122,7 +117,7 @@ def fig1():
     n_ident = ch['identified_total']
     n_dup = ch['duplicates_removed']
     n_scr = ch['screened_title_abstract']
-    n_excl = ch['excluded_at_title_abstract'] + ch['fulltext_recheck']['records_reclassified_as_eligible']
+    n_excl = ch['excluded_at_title_abstract']
     n_ft = ch['fulltext_recheck']['excluded_records_with_full_text_available']
     n_noft = ch['fulltext_recheck']['excluded_records_without_full_text']
     n_new = ch['fulltext_recheck']['records_reclassified_as_eligible']
@@ -130,7 +125,7 @@ def fig1():
     n_assess = n_prog + n_ft
     n_ft_excl = n_assess - N
 
-    # PRISMA 为整页图；保持经典四阶段排版。文字全部经渲染测量，超框自动缩小字号。
+
     fig, ax = plt.subplots(figsize=(8.6, 9.4))
     ax.set_xlim(0, 10)
     ax.set_ylim(0, 12.4)
@@ -174,7 +169,7 @@ def fig1():
     CX = LX + LW / 2
     stag = dict(fontsize=8.4, fontweight='bold', ha='center', color=C['blue'])
 
-    # ---- 阶段标签置于各阶段方框上方，不与方框重叠 ----
+
     ax.text(5.0, 11.95, 'Identification', **stag)
     box(LX, 10.35, LW, 1.35,
         'Records identified from databases\n(n = %s)\n'
@@ -189,13 +184,25 @@ def fig1():
     box(LX, 7.70, LW, 1.42,
         'Records screened at title/abstract level\n(n = %s)\n'
         'Topic, article type, language and date criteria;\n'
-        'LLM-assisted, three independent runs (Fleiss\u2019 \u03ba = 0.936)'
+        'LLM-assisted, three repeated runs (Fleiss\u2019 \u03ba = 0.936)'
         % format(n_scr, ','), C['blue_l'], C['blue'])
-    box(RX, 7.70, RW, 1.42,
+    EB = ch['exclusion_breakdown']
+    TAR = ch['title_abstract_exclusion_reasons']
+    box(RX, 7.00, RW, 2.15,
         'Records excluded at title/abstract\nscreening (n = %s)\n\n'
-        'Full text available and re-assessed: %s\nNo full text available: %s'
-        % (format(n_excl, ','), format(n_ft, ','), format(n_noft, ',')),
-        C['grey_l'], C['grey'], fs=7.6, align='left')
+        'No nondental 3D software: %s\n'
+        'Outside the scope of dentistry: %s\n'
+        'Not an original research report: %s\n'
+        'Other / not classifiable: %s\n'
+        'Outside the date window: %s\n\n'
+        'Full text available: %s; none: %s'
+        % (format(n_excl, ','), format(TAR['no_nondental_3d_software_identified'], ','),
+           format(TAR['outside_the_scope_of_dentistry'], ','),
+           format(TAR['not_an_original_research_report'], ','),
+           format(TAR['other_or_not_classifiable'], ','),
+           format(TAR['outside_the_prespecified_date_window'], ','),
+           format(n_ft, ','), format(n_noft, ',')),
+        C['grey_l'], C['grey'], fs=7.4, align='left')
     arrow(CX, 10.35, CX, 9.12)
     arrow(5.83, 8.41, 6.15, 8.41)
 
@@ -205,23 +212,25 @@ def fig1():
         '613 progressed from title/abstract screening\n'
         '+ %s excluded records re-assessed in full text'
         % (format(n_assess, ','), format(n_ft, ',')), C['blue_l'], C['blue'])
-    EB = ch['exclusion_breakdown']
-    box(RX, 5.05, RW, 1.67,
-        'Records excluded after\nfull-text assessment (n = %s)\n\n'
+    box(RX, 4.60, RW, 2.20,
+        'Records excluded after full-text\nassessment (n = %s)\n\n'
         'Not eligible on full-text review: %s\n'
         'Excluded at full-text screening: %s\n'
+        '  (41 eligibility; 3 software; 3 date)\n'
         'No eligible package in full text: %s\n'
         'Only named tool not 3D software: %s\n'
         'Outside the date window: %s\n'
-        'Narrative review / software unsupported: %s'
+        'Narrative review / unsupported: %s\n'
+        'No full text, package not in abstract: %s'
         % (format(n_ft_excl, ','),
            format(n_ft - n_new, ','),
            EB['excluded_at_full_text_screening'],
            EB['removed_from_previous_set_no_named_software'],
            EB['software_scope_not_a_nondental_3d_package'],
            EB['outside_prespecified_date_window'],
-           EB['current_audit_narrative_review_or_unsupported_software']),
-        C['grey_l'], C['grey'], fs=7.6, align='left')
+           EB['current_audit_narrative_review_or_unsupported_software'],
+           EB['no_evidence_of_named_package_in_full_text_or_abstract']),
+        C['grey_l'], C['grey'], fs=7.4, align='left')
     arrow(CX, 7.70, CX, 6.72)
     arrow(5.83, 5.88, 6.15, 5.88)
 
@@ -231,32 +240,32 @@ def fig1():
         C['green_l'], C['green'], bold=True, fs=9.4)
     arrow(CX, 5.20, CX, 4.30)
 
-    # ---- 全文重评说明放在右栏（与 Included 同排），虚线不再穿过任何文本框 ----
+
     box(RX, 3.05, RW, 1.25,
         'Full-text re-assessment\nof the %s excluded records\n'
         '\u2192 %s met the eligibility criteria\n    and were added to the review'
         % (format(n_ft, ','), format(n_new, ',')),
         C['amber_l'], C['amber'], fs=7.6, align='left')
-    arrow(RX + RW / 2, 5.05, RX + RW / 2, 4.30, color=C['amber'], ls='--')
+    arrow(RX + RW / 2, 4.60, RX + RW / 2, 4.30, color=C['amber'], ls='--')
 
     save(fig, 'Figure1_PRISMA')
 
 
 # ==================================================================
-# Figure 2 — 领域全景（趋势 / 地图 / 研究设计 / 专科）
+
 # ==================================================================
 def fig2():
     tr = S['trend']
     x = np.arange(len(HALF))
     v = [tr[h] for h in HALF]
 
-    # 按最终印刷尺寸绘制（全幅 17.5 cm），字号即为印刷字号
+
     fig = plt.figure(figsize=(FIG_W, 9.9))
     gs = gridspec.GridSpec(3, 2, figure=fig, height_ratios=[1.0, 1.30, 1.02],
                            hspace=0.38, wspace=0.28,
                            left=0.095, right=0.985, top=0.982, bottom=0.062)
 
-    # (a) 趋势 —— 通栏
+
     ax = fig.add_subplot(gs[0, :])
     ax.bar(x, v, color=C['blue_l'], edgecolor=C['blue'], lw=0.6, width=0.68, zorder=2)
     for i, val in enumerate(v):
@@ -268,7 +277,7 @@ def fig2():
     ax.set_title('(a)', fontsize=FS['panel'], loc='left', pad=4, fontweight='bold')
     tidy(ax)
 
-    # (b) 世界地图 —— 通栏，标注国名与数量
+
     ax = fig.add_subplot(gs[1, :])
     try:
         import geopandas as gpd
@@ -294,16 +303,16 @@ def fig2():
                  "People's Republic of China": 'China', 'Czechia': 'Czech Republic',
                  'Russian Federation': 'Russia', 'United Republic of Tanzania': 'Tanzania',
                  'Republic of Türkiye': 'Türkiye', 'Turkiye': 'Türkiye'}
-        # 标签相对国土地理位置的偏移（度）。仅标注前 8 位；
-        # 把标签推到大西洋、撒哈拉、太平洋等空白区，并靠不同纬度错开，杜绝叠字。
+
+
         NUDGE = {'USA': (-14, -10), 'BRA': (-11, -8), 'CHN': (-10, -6), 'TUR': (-22, -14),
                  'ITA': (-48, -6), 'DEU': (0, 12), 'KOR': (18, -12), 'EGY': (-14, -22),
                  'IND': (6, -12), 'ESP': (-30, -14), 'JPN': (16, 8), 'CHE': (-24, -2)}
         halo = [withStroke(linewidth=2.0, foreground='white')]
         inv = ax.transData.inverted()
 
-        # 标注文献量最多的 3 个国家（正文点名的领先国家），分别放进
-        # 东太平洋、非洲内陆、东南太平洋三片互不相邻的空白区，杜绝叠字。
+
+
         NUDGE5 = {'CHN': (40, -22), 'TUR': (-16, -24), 'USA': (-6, -28)}
         items = []
         for code, cnt in reg.head(3).items():
@@ -347,7 +356,7 @@ def fig2():
         ax.set_title('(b)', fontsize=FS['panel'], loc='left', pad=4, fontweight='bold')
         tidy(ax, grid='x')
 
-    # (c) 研究设计
+
     ax = fig.add_subplot(gs[2, 0])
     st = S['study_type']
     lblmap = {'computational': 'Computational /\nsimulation', 'in_vitro': 'In vitro',
@@ -367,7 +376,7 @@ def fig2():
     ax.set_title('(c)', fontsize=FS['panel'], loc='left', pad=4, fontweight='bold')
     tidy(ax, grid='x')
 
-    # (d) 专科 —— 列出全部 12 个专科
+
     ax = fig.add_subplot(gs[2, 1])
     sp = S['speciality']
     ks = list(sp.keys())[::-1]
@@ -392,7 +401,7 @@ def fig2():
 
 
 # ==================================================================
-# Figure 3 — 软件格局
+
 # ==================================================================
 def fig3():
     fam = {}
@@ -410,10 +419,10 @@ def fig3():
                            left=0.135, right=0.985, top=0.965, bottom=0.085,
                            height_ratios=[1.30, 1.0])
 
-    # (a) 软件功能族 —— 左下
+
     ax = fig.add_subplot(gs[1, 0])
     items = sorted(fam_n.items(), key=lambda x: -x[1])[:6]
-    labs = [FAMILY[k] for k, _ in items]          # 保留换行，避免标签过长导致幅面变宽
+    labs = [FAMILY[k] for k, _ in items]
     vals = [v for _, v in items]
     ypos = np.arange(len(items))[::-1]
     ax.barh(ypos, vals, color=[SEQ_L[i] for i in range(len(items))],
@@ -428,7 +437,7 @@ def fig3():
     ax.set_title('(a)', fontsize=10.5, loc='left', pad=6, fontweight='bold')
     tidy(ax, grid='x')
 
-    # (b) 最常报告的软件包 —— 通栏
+
     ax = fig.add_subplot(gs[0, :])
     top = list(S['software_top'].items())[:12][::-1]
     labs = [k for k, _ in top]
@@ -444,7 +453,7 @@ def fig3():
     ax.set_title('(b)', fontsize=FS['panel'], loc='left', pad=6, fontweight='bold')
     tidy(ax, grid='x')
 
-    # (c) 每篇研究使用的软件包数 —— 右下
+
     ax = fig.add_subplot(gs[1, 1])
     cnt = pd.Series([len(set(l)) for l in d['_soft_l']]).value_counts().sort_index()
     cnt = cnt[cnt.index > 0]
@@ -453,7 +462,7 @@ def fig3():
                   width=0.62)
     for xx, yy in zip(cnt.index, cnt.values):
         ax.text(xx, yy + max(cnt.values) * 0.02, str(yy), ha='center', fontsize=7.2)
-    ax.set_xlabel('Non-dental software packages per study')
+    ax.set_xlabel('Nondental software packages per study')
     ax.set_ylabel('Number of studies')
     ax.set_ylim(0, max(cnt.values) * 1.18)
     ax.set_title('(c)', fontsize=10.5, loc='left', pad=6, fontweight='bold')
@@ -463,7 +472,7 @@ def fig3():
 
 
 # ==================================================================
-# Figure 4 — 数据驱动工作流原型
+
 # ==================================================================
 def fig4():
     desc = pd.read_csv(os.path.join(ANA, '工作流分型_描述.csv'))
@@ -508,7 +517,7 @@ def fig4():
                      'Morphological &\nphenotypic analysis'}
     SCEN = list(SCEN_FULL.keys())
 
-    # 计算每个原型的场景构成
+
     comp, sizes = {}, {}
     for a in sorted(desc['Archetype']):
         sub = d[d['Archetype'] == a]
@@ -559,7 +568,7 @@ def fig4():
 
 
 # ==================================================================
-# Figure 5 — 专科 × 软件功能族 列联分析（标准化残差）
+
 # ==================================================================
 def fig5():
     from scipy.stats import chi2_contingency
@@ -589,7 +598,7 @@ def fig5():
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(FIG_W, 3.6),
                                    gridspec_kw={'wspace': 0.26, 'left': 0.215,
                                                 'right': 0.975, 'top': 0.905, 'bottom': 0.185})
-    # 轴标签用缩写（全称见图注），避免长字符串旋转后难以阅读
+
     SPEC_ABBR = {'Prosthodontics': 'Prosthodontics',
                  'Oral and Maxillofacial Surgery': 'OMF surgery',
                  'Oral Implantology': 'Implantology',
@@ -637,7 +646,7 @@ def fig5():
 
 
 # ==================================================================
-# Figure 6 — 纳入研究报告的优势 / 挑战 / 缺口
+
 # ==================================================================
 def fig6():
     fp = os.path.join(ANA, 'RQ3_频次汇总.json')

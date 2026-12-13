@@ -1,23 +1,5 @@
 # -*- coding: utf-8 -*-
-"""
-run_pipeline.py -- reproduce every quantitative value in the manuscript.
-
-Prerequisites
--------------
-1. Set SCOPING_ROOT to a working copy of the project (the folder that contains
-   03_数据/, 04_代码/, 05_图表/). If it is not set, the repository layout is assumed.
-2. Python 3.12 with pandas, numpy, scipy, scikit-learn, matplotlib, geopandas,
-   PyMuPDF, openpyxl, python-docx, requests.
-3. To re-run the model-assisted steps, copy 01_protocol/config.example.json to
-   <SCOPING_ROOT>/07_AI重跑原始记录/config.local.json and insert your own API key.
-   The model-assisted steps are NOT required for reproducing the reported numbers:
-   their outputs are already in 04_logs/, and only the analysis steps below are
-   needed to regenerate the statistics, tables and figures.
-Usage
------
-    python run_pipeline.py --from 04        # run from stage 04 onwards
-    python run_pipeline.py --list           # show the order and skip
-"""
+"""Utility script for the scoping review pipeline."""
 import argparse
 import os
 import subprocess
@@ -46,7 +28,7 @@ PIPELINE = [
     ('07_documents', '_tools_supp3.py', 'Supplementary File 3 and the provenance table'),
 ]
 
-# 模型辅助步骤：复跑需要 API 密钥，默认跳过（其输出已在 04_logs/）
+
 MODEL_STEPS = [
     ('01_screening', '_tools_prisma_reason_pass.py', 'exclusion reasons'),
     ('01_screening', '_tools_consistency.py', 'three-run agreement'),

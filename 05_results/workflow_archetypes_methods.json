@@ -1,8 +1,8 @@
 {
   "k": 4,
-  "silhouette": 0.3486002229243115,
-  "bootstrap_ARI_mean": 0.712447461478544,
-  "bootstrap_ARI_sd": 0.1213845192786914,
+  "silhouette": 0.357591248131881,
+  "bootstrap_ARI_mean": 0.745498794136111,
+  "bootstrap_ARI_sd": 0.08316788982630188,
   "n_bootstrap": 100,
   "features": [
     "Segmentation/Reconstruction",
@@ -19,5 +19,6 @@
     "Additive manufacturing",
     "Scientific computing / visualisation"
   ],
+  "N": 834,
   "method": "multi-hot (6 scenarios + 7 software families) -> Jaccard distance -> average-linkage hierarchical clustering"
 }
