@@ -7,7 +7,14 @@
 
 ## Revised analysis (855 studies)
 
-Use [figshare version 12](https://doi.org/10.6084/m9.figshare.33900364.v12) and select [JJOD-D-26-01944_revision_855.zip](https://ndownloader.figshare.com/files/72844141). Extract it and run `python reproduce.py` with NumPy, SciPy and scikit-learn installed. The package contains the locked study data, 139 software labels, the analysis matrix, clustering and stability checks, permutation tests and date evidence. Figure 2a uses 813 archived dates. The sensitivity analysis uses 853 dates. File checksums are in SHA256.txt.
+Use [figshare version 13](https://doi.org/10.6084/m9.figshare.33900364.v13) and select [JJOD-D-26-01944_R34_855.zip](https://ndownloader.figshare.com/files/72844915). Extract it and run `python reproduce.py` with NumPy, SciPy and scikit-learn installed. The package contains the locked study data, 139 software labels, the analysis matrix, clustering and stability checks, permutation tests and date evidence. Figure 2a uses the 853 dated studies in the expanded series as the primary analysis. The 813 studies with sufficiently precise dates in the search records form the sensitivity analysis. R34 supersedes the analysis labels in the earlier 855-study ZIP. The study data and numerical results are unchanged.
+
+| Analysis | Studies | 2020-H2 | 2026-H1 | Increase per half-year | Without 2026-H1 |
+|---|---:|---:|---:|---:|---:|
+| Primary | 853 | 43 | 128 | 5.60 | 4.17 |
+| Sensitivity | 813 | 43 | 118 | 5.18 | 3.99 |
+
+Use the expanded and archived columns in Counts.csv, respectively. Two studies with only a publication year remain in the review but are excluded from both trend analyses. File checksums are in SHA256.txt.
 
 ## Historical materials (834 studies)
 
