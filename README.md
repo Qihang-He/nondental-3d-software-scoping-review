@@ -5,18 +5,17 @@
 **Repository DOI:** 10.6084/m9.figshare.33900364
 **Code repository:** https://github.com/Qihang-He/nondental-3d-software-scoping-review
 
-This archive contains everything needed to regenerate every number, table and figure in the
-manuscript: the search strings, the screening prompt and decoding parameters, the complete model
-logs, the locked analysis dataset, the analysis scripts, the derived statistics and the per-record
-verification verdicts.
+## Revised analysis (855 studies)
 
-**Locked dataset:** `06_data/locked_analysis_dataset.csv` — 834 included studies, one row per study.
-Every count in the manuscript, the figures and the supplementary files is generated from this file.
-A reader-facing version of the same data, with English field labels and definitions, is supplied with
-the manuscript as Supplementary File 6 (also archived in `07_supplementary/`).
+Use [figshare version 12](https://doi.org/10.6084/m9.figshare.33900364.v12) and select [JJOD-D-26-01944_revision_855.zip](https://ndownloader.figshare.com/files/72844141). Extract it and run `python reproduce.py` with NumPy, SciPy and scikit-learn installed. The package contains the locked study data, 139 software labels, the analysis matrix, clustering and stability checks, permutation tests and date evidence. Figure 2a uses 813 archived dates. The sensitivity analysis uses 853 dates. File checksums are in SHA256.txt.
 
-Execution order is given in `PIPELINE.md`, the file inventory with checksums in `INVENTORY.md`, and
-the script index in `02_scripts/MANIFEST.csv`.
+## Historical materials (834 studies)
+
+The folders below and the original deposit ZIP preserve the earlier analysis. They document its provenance. Use the revised ZIP for current counts. The following clarifications supersede earlier descriptions.
+
+- Each main screening run in `04_logs` contains 2,540 response records. For 23 additional titles, `screening_run_extra_parsed.csv` contains 69 classifications and response texts in the 原始返回 field. There are no separate raw request logs for those supplementary calls in the deposit.
+- Use the Chinese outcome prompt in `01_protocol`. Some definitions in the English translation differ.
+- There was no 200-record human validation set. The historical author check covered 100 included and 50 excluded records.
 
 ---
 
@@ -115,3 +114,4 @@ The data files contain no author-identifying information: country is recorded as
 institutional field is present. The article is under double-anonymous review, so author names appear
 only in `CITATION.cff` and in the code-repository URL, which are not part of the anonymised manuscript
 file.
+
